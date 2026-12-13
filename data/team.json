@@ -3,57 +3,654 @@
     {
       "character": "noah",
       "class": "Seraph",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
-    },
-    {
-      "character": "mio",
-      "class": "Yumsmith",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
-    },
-    {
-      "character": "eunie",
-      "class": "War Medic",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
-    },
-    {
-      "character": "taion",
-      "class": "Lifesage",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
+      "build": "Element Genesis",
+      "role": "Atacante (controlado por você) + fonte de Awakening",
+      "rating": "Dano ★★★★★ · Consistência ★★★★☆",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "Seraph rank 20",
+          "stepIds": [
+            "missao-a-twist-of-fate",
+            "noah-seraph-liberar",
+            "noah-seraph-r10",
+            "ethel-amadurecimento",
+            "noah-seraph-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Element Genesis (Talent Art, Royal Summoner R20)",
+          "stepIds": [
+            "royal-summoner-keves-castle",
+            "noah-royal-summoner-r10",
+            "missao-from-atop-her-throne",
+            "noah-royal-summoner-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Summon Element (Royal Summoner R1)",
+          "stepIds": [
+            "royal-summoner-keves-castle"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Quickdraw (Full Metal Jaguar R10)",
+          "stepIds": [
+            "missao-a-gray-matter",
+            "noah-full-metal-jaguar-liberar",
+            "noah-full-metal-jaguar-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Cross Impact (Flash Fencer R10)",
+          "stepIds": [
+            "missao-no-want-of-courage",
+            "noah-flash-fencer-r10"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Ultimate Qigong (Thaumaturge R5)",
+          "stepIds": [
+            "missao-going-beyond-power",
+            "noah-thaumaturge-liberar",
+            "noah-thaumaturge-r5"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Critical Strike (Flash Fencer R5)",
+          "stepIds": [
+            "missao-no-want-of-courage",
+            "noah-flash-fencer-r5"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Empowered Combo",
+          "stepIds": [
+            "gema-empowered-combo"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Analyze Weakness",
+          "stepIds": [
+            "gema-analyze-weakness"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Swelling Blessing (flex)",
+          "stepIds": [
+            "gema-swelling-blessing"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Saturni Rings",
+          "stepIds": [
+            "acessorio-saturni-rings"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Shackle Ring",
+          "stepIds": [
+            "acessorio-shackle-ring"
+          ]
+        }
+      ]
     },
     {
       "character": "lanz",
       "class": "Soulhacker",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
+      "build": "Buffer",
+      "role": "Buffer (buffs para o time todo)",
+      "rating": "Utilidade ★★★★★★ (a maior do guia)",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "Soulhacker rank 20 (alma: Heal Soul)",
+          "stepIds": [
+            "missao-doing-it-my-way",
+            "missao-my-memories",
+            "lanz-soulhacker-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Battle Pheromone",
+          "stepIds": [
+            "lanz-soul-battle-pheromone"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Butterfly Dust",
+          "stepIds": [
+            "lanz-soul-butterfly-dust"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Dragon Decree",
+          "stepIds": [
+            "lanz-soul-dragon-decree"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Desperate Charge",
+          "stepIds": [
+            "lanz-soul-desperate-charge"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Snake Eyes",
+          "stepIds": [
+            "lanz-soul-snake-eyes"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Strength Support",
+          "stepIds": [
+            "lanz-soul-strength-support"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Large-Scale Shock",
+          "stepIds": [
+            "lanz-soul-large-scale-shock"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Swelling Blessing",
+          "stepIds": [
+            "gema-swelling-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Soothing Breath",
+          "stepIds": [
+            "gema-soothing-breath"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Lifesaving Expertise",
+          "stepIds": [
+            "gema-lifesaving-expertise"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Gust Bracelet",
+          "stepIds": [
+            "acessorio-gust-bracelet"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Shield Belt",
+          "stepIds": [
+            "acessorio-shield-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "character": "eunie",
+      "class": "War Medic",
+      "build": "AI Buffer / Flagger",
+      "role": "Flagger (passa os buffs com Resonant Flag) e cura",
+      "rating": "Cura ★★★☆☆ · Utilidade ★★★★★",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "War Medic rank 20",
+          "stepIds": [
+            "missao-the-kind-right-hand",
+            "eunie-war-medic-liberar",
+            "eunie-war-medic-r10",
+            "missao-im-a-mechanic",
+            "eunie-war-medic-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Glittering Melody (Talent Art, Troubadour R20)",
+          "stepIds": [
+            "missao-side-story-mio",
+            "eunie-troubadour-liberar",
+            "eunie-troubadour-r10",
+            "missao-happiness",
+            "eunie-troubadour-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Ring o' Roses (Troubadour R10)",
+          "stepIds": [
+            "missao-side-story-mio",
+            "eunie-troubadour-liberar",
+            "eunie-troubadour-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Aureole (Signifer R1)",
+          "stepIds": [
+            "missao-transparent-dreams",
+            "eunie-signifer-liberar"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Resonant Flag (Signifer R10)",
+          "stepIds": [
+            "missao-transparent-dreams",
+            "eunie-signifer-liberar",
+            "eunie-signifer-r5",
+            "eunie-signifer-r10"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "All About Support (Signifer R5)",
+          "stepIds": [
+            "missao-transparent-dreams",
+            "eunie-signifer-liberar",
+            "eunie-signifer-r5"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Strengthening Gambit (Strategos R5)",
+          "stepIds": [
+            "missao-unwavering-resolve",
+            "eunie-strategos-liberar",
+            "eunie-strategos-r5"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Swelling Blessing",
+          "stepIds": [
+            "gema-swelling-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Refined Blessing",
+          "stepIds": [
+            "gema-refined-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Lifesaving Expertise",
+          "stepIds": [
+            "gema-lifesaving-expertise"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Shield Belt",
+          "stepIds": [
+            "acessorio-shield-belt"
+          ]
+        }
+      ]
     },
     {
       "character": "sena",
       "class": "Ogre",
-      "build": "",
-      "role": "",
-      "rating": "",
-      "pieces": []
+      "build": "AI Combo",
+      "role": "Suporte de combo (Break → Topple → Launch)",
+      "rating": "Utilidade ★★★★★",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "Ogre rank 20",
+          "stepIds": [
+            "missao-side-story-sena",
+            "sena-ogre-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Glittering Melody (Talent Art, Troubadour R20)",
+          "stepIds": [
+            "missao-side-story-mio",
+            "sena-troubadour-liberar",
+            "sena-troubadour-r10",
+            "missao-happiness",
+            "sena-troubadour-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Flashback (Yumsmith R10)",
+          "stepIds": [
+            "missao-a-nopons-counsel",
+            "sena-yumsmith-liberar",
+            "sena-yumsmith-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Shield Bash (Guardian Commander R10)",
+          "stepIds": [
+            "missao-where-the-heart-is",
+            "sena-guardian-commander-liberar",
+            "sena-guardian-commander-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Soaring Tempest (Lone Exile R10)",
+          "stepIds": [
+            "missao-the-wrath-of-ashera",
+            "sena-lone-exile-liberar",
+            "sena-lone-exile-r10"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Strengthening Gambit (Strategos R5)",
+          "stepIds": [
+            "missao-unwavering-resolve",
+            "sena-strategos-liberar",
+            "sena-strategos-r5"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Frenzied Combo (Martial Artist R15)",
+          "stepIds": [
+            "martial-artist-historia",
+            "sena-martial-artist-r10",
+            "missao-knowing-your-family",
+            "sena-martial-artist-r15"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Capable Hands (Flash Fencer R15) — flex",
+          "stepIds": [
+            "missao-no-want-of-courage",
+            "ethel-amadurecimento",
+            "sena-flash-fencer-liberar",
+            "sena-flash-fencer-r15"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Refined Blessing",
+          "stepIds": [
+            "gema-refined-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Doublestrike",
+          "stepIds": [
+            "gema-doublestrike"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Accurate Grace",
+          "stepIds": [
+            "gema-accurate-grace"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Break Brooch",
+          "stepIds": [
+            "acessorio-break-brooch"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Platinum Belt",
+          "stepIds": [
+            "acessorio-platinum-belt"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Tyrant Ring",
+          "stepIds": [
+            "acessorio-tyrant-ring"
+          ]
+        }
+      ]
+    },
+    {
+      "character": "taion",
+      "class": "Yumsmith",
+      "build": "AI Combo",
+      "role": "Suporte de combo (Break e Launch)",
+      "rating": "Utilidade ★★★★★",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "Yumsmith rank 20",
+          "stepIds": [
+            "missao-a-nopons-counsel",
+            "taion-yumsmith-liberar",
+            "taion-yumsmith-r10",
+            "missao-culinary-repertoire",
+            "taion-yumsmith-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Glittering Melody (Talent Art, Troubadour R20)",
+          "stepIds": [
+            "missao-side-story-mio",
+            "taion-troubadour-liberar",
+            "taion-troubadour-r10",
+            "missao-happiness",
+            "taion-troubadour-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Glitter Stream (Incursor R10)",
+          "stepIds": [
+            "missao-her-reasons",
+            "taion-incursor-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Crimson Lance (Seraph R10) — no lugar de Tri-Slash (DLC)",
+          "stepIds": [
+            "missao-a-twist-of-fate",
+            "taion-seraph-r10"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Strengthening Gambit (Strategos R5)",
+          "stepIds": [
+            "missao-unwavering-resolve",
+            "taion-strategos-r5"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Frenzied Combo (Martial Artist R15)",
+          "stepIds": [
+            "martial-artist-historia",
+            "taion-martial-artist-liberar",
+            "missao-knowing-your-family",
+            "taion-martial-artist-r15"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Refined Blessing",
+          "stepIds": [
+            "gema-refined-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Doublestrike",
+          "stepIds": [
+            "gema-doublestrike"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Accurate Grace",
+          "stepIds": [
+            "gema-accurate-grace"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Break Brooch",
+          "stepIds": [
+            "acessorio-break-brooch"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Thermo Headgear",
+          "stepIds": [
+            "acessorio-thermo-headgear"
+          ]
+        }
+      ]
+    },
+    {
+      "character": "mio",
+      "class": "Lifesage",
+      "build": "AI Healer",
+      "role": "Cura principal",
+      "rating": "Cura ★★★★★ · Utilidade ★★☆☆☆",
+      "pieces": [
+        {
+          "type": "classe",
+          "name": "Lifesage rank 20",
+          "stepIds": [
+            "lifesage-hall-of-the-serene",
+            "mio-lifesage-r10",
+            "missao-grasping-my-future",
+            "mio-lifesage-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Glittering Melody (Talent Art, Troubadour R20)",
+          "stepIds": [
+            "missao-side-story-mio",
+            "mio-troubadour-r10",
+            "missao-happiness",
+            "mio-troubadour-r20"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Advanced Cooldown (War Medic R10)",
+          "stepIds": [
+            "missao-the-kind-right-hand",
+            "mio-war-medic-liberar",
+            "mio-war-medic-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Multi Blast (War Medic R1)",
+          "stepIds": [
+            "missao-the-kind-right-hand",
+            "mio-war-medic-liberar"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "All About Support (Signifer R5)",
+          "stepIds": [
+            "missao-transparent-dreams",
+            "mio-signifer-liberar",
+            "mio-signifer-r5"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Strengthening Gambit (Strategos R5)",
+          "stepIds": [
+            "missao-unwavering-resolve",
+            "mio-strategos-liberar",
+            "mio-strategos-r5"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Refined Blessing",
+          "stepIds": [
+            "gema-refined-blessing"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Soothing Breath",
+          "stepIds": [
+            "gema-soothing-breath"
+          ]
+        },
+        {
+          "type": "gema",
+          "name": "Lifesaving Expertise",
+          "stepIds": [
+            "gema-lifesaving-expertise"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Solis Rings",
+          "stepIds": [
+            "acessorio-solis-rings"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Shield Belt",
+          "stepIds": [
+            "acessorio-shield-belt"
+          ]
+        }
+      ]
     }
   ],
   "hero": {
-    "name": "",
-    "class": "",
-    "reason": "",
-    "status": "a-conferir"
+    "name": "Ashera",
+    "class": "Lone Exile",
+    "reason": "O time não tem Defensor, e o guia recomenda um Defensor \"de fachada\" para as condições da IA (campos, Heal Soul do Soulhacker). Ashera é a Defensora com melhor sobrevivência no guia (Lone Exile: Sobrevivência ★★★★★).",
+    "status": "confirmado"
   },
-  "notes": []
+  "notes": [
+    "Time escolhido a partir das notas do guia (seção Class Builds) seguindo a receita da seção Party Building: 1 atacante, 1 Buffer Soulhacker, 1 Flagger, 1 fonte de Awakening (o Seraph) e suportes de combo.",
+    "Troca 1: Mio ficou com Lifesage e Taion com Yumsmith (o design dizia o contrário). Mio é a herdeira do Lifesage (vem liberada na hora) e Taion libera Yumsmith com 3.400 CP, contra 4.250 da Mio.",
+    "Troca 2: Tri-Slash (Master Art do guia para o Yumsmith AI Combo) é do DLC; no lugar entrou Crimson Lance (Seraph R10), que o guia lista como Master Art de suporte de combo, e o Taion é o herdeiro do Seraph.",
+    "Só existe um Solis Rings por jogo: vai para a Mio (cura principal). A Eunie usa o espaço livre.",
+    "Capable Hands: o guia diz que um usuário de Glittering Melody precisa dela; ficou com a Sena, que libera Flash Fencer mais barato (2.475 CP).",
+    "Observação: o Noah é quem mais demora para liberar o Seraph (6.915 CP). Mantido porque o guia diz que o Noah é o atacante mais equilibrado; a aptidão só muda a velocidade, não a força.",
+    "Gemas: cada gema é fabricada uma vez e todos podem usar."
+  ]
 }

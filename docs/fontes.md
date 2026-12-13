@@ -1,0 +1,21 @@
+# Fontes e decisões dos dados
+
+Lido em 13/12/2026 pelo navegador do canvas do Maestri. A wiki (Fandom) recusa leitura automática.
+
+## Fontes
+- Guia: "Xenoblade Chronicles 3 Postgame Combat: Guide and Mechanics" (beta382 e Discord do Xenoblade). Seções Party Building, Buildcrafting e Class Builds: https://docs.google.com/document/d/1jk31xdLvfPrOjoQtGr-6PRH_4Cd2B_k_dFGSS6vSJ1g/mobilebasic
+- Wiki, página de cada classe: em que rank cada Master Art e cada Master Skill é liberada, e quanto CP cada personagem precisa. Exemplo: https://xenoblade.fandom.com/wiki/Seraph
+- Wiki, Hero Quest: capítulo, local, nível e requisitos das missões de herói e de ascensão. https://xenoblade.fandom.com/wiki/Hero_Quest
+- Wiki, Battle Arts (seção Master Arts): "A Master Art will be automatically unlocked upon unlocking a class and a second Master Art is unlocked upon reaching Rank 10. Upon reaching the maximum rank for a class, that class's Talent Art is unlocked as a Master Art."
+- Wiki, Soulhacker: qual monstro único dá cada arte ou habilidade, e como evoluí-la.
+- Wiki, página de cada acessório: onde conseguir.
+- Wiki, Gem (XC3): as gemas são fabricadas uma vez e todos os personagens podem usar a mesma.
+
+## Hipóteses do design
+- **Dois personagens com a mesma classe:** não confirmei. Não importa para este time, porque as 6 classes são diferentes (o validador recusa classe repetida).
+- **Aptidão:** a wiki mostra a nota em imagem, mas mostra o CP que cada personagem precisa para liberar a classe. Usei o CP no lugar da nota. Por isso Mio e Taion trocaram de classe (veja as notas em `data/team.json`).
+- **Herói:** Ashera (Lone Exile), porque o time não tem Defensor e várias montagens do guia pedem um "Defensor de fachada" para as condições da IA.
+
+## Onde os passos foram encaixados (escolha minha)
+- O capítulo de cada passo é o capítulo em que a classe ou a missão fica disponível, segundo a wiki.
+- Gemas e acessórios lendários ficam em "pós-história", porque dependem de inimigos de nível alto ou de baús do fim de jogo. Os comuns podem ser feitos antes.
