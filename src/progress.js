@@ -19,14 +19,21 @@ export function saveDone(storage, done) {
   storage.setItem(STORAGE_KEY, JSON.stringify([...done]));
 }
 
+// Quem precisa do passo: um personagem, uma lista deles ou "todos" (os seis).
+export function stepCharacters(step) {
+  if (step.character === 'todos') return CHARACTERS;
+  return Array.isArray(step.character) ? step.character : [step.character];
+}
+
 export function computeProgress(steps, done) {
   const byCharacter = Object.fromEntries(CHARACTERS.map((c) => [c, { done: 0, total: 0 }]));
   let doneCount = 0;
   for (const step of steps) {
     const isDone = done.has(step.id);
     if (isDone) doneCount++;
-    const bucket = byCharacter[step.character];
-    if (bucket) {
+    for (const c of stepCharacters(step)) {
+      const bucket = byCharacter[c];
+      if (!bucket) continue;
       bucket.total++;
       if (isDone) bucket.done++;
     }
@@ -46,7 +53,7 @@ export function groupByChapter(steps) {
 
 export function filterSteps(steps, { character, hideDone } = {}, done) {
   return steps.filter((s) =>
-    (!character || s.character === character || s.character === 'todos') &&
+    (!character || stepCharacters(s).includes(character)) &&
     (!hideDone || !done.has(s.id)));
 }
 

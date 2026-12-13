@@ -1,4 +1,4 @@
-import { CHARACTERS, CHAPTERS } from './progress.js';
+import { CHARACTERS, CHAPTERS, stepCharacters } from './progress.js';
 
 const KINDS = ['classe', 'rank', 'missao-heroi', 'missao-ascensao', 'master-skill', 'master-art', 'gema', 'acessorio', 'outro'];
 const STATUSES = ['confirmado', 'a-conferir'];
@@ -7,13 +7,13 @@ const STATUSES = ['confirmado', 'a-conferir'];
 export function validateData(steps, team) {
   const errors = [];
   const ids = new Set();
-  const owner = new Map(steps.map((s) => [s.id, s.character]));
+  const owners = new Map(steps.map((s) => [s.id, validCharacter(s.character) ? stepCharacters(s) : []]));
   for (const s of steps) {
     const where = `passo "${s.id}"`;
     if (ids.has(s.id)) errors.push(`${where}: id repetido`);
     ids.add(s.id);
     if (!CHAPTERS.includes(s.chapter)) errors.push(`${where}: capítulo inválido (${s.chapter})`);
-    if (!CHARACTERS.includes(s.character) && s.character !== 'todos') errors.push(`${where}: personagem inválido (${s.character})`);
+    if (!validCharacter(s.character)) errors.push(`${where}: personagem inválido (${s.character})`);
     if (!KINDS.includes(s.kind)) errors.push(`${where}: tipo inválido (${s.kind})`);
     if (typeof s.source !== 'string' || !s.source.startsWith('http')) errors.push(`${where}: sem fonte`);
     if (!STATUSES.includes(s.status)) errors.push(`${where}: status inválido (${s.status})`);
@@ -29,11 +29,29 @@ export function validateData(steps, team) {
     for (const p of m.pieces ?? []) {
       for (const id of p.stepIds ?? []) {
         if (!ids.has(id)) errors.push(`${m.character} / ${p.name}: passo inexistente (${id})`);
-        else if (owner.get(id) !== m.character && owner.get(id) !== 'todos') {
-          errors.push(`${m.character} / ${p.name}: passo de outro personagem (${id}) — marque-o como "todos"`);
+        else if (!owners.get(id).includes(m.character)) {
+          errors.push(`${m.character} / ${p.name}: passo de outro personagem (${id}) — inclua ${m.character} na lista do passo`);
         }
       }
     }
   }
+  // Passo com lista de nomes: cada nome da lista precisa usá-lo em alguma peça.
+  const usedBy = new Map();
+  for (const m of members) for (const p of m.pieces ?? []) for (const id of p.stepIds ?? []) {
+    if (!usedBy.has(id)) usedBy.set(id, new Set());
+    usedBy.get(id).add(m.character);
+  }
+  for (const s of steps) {
+    if (!Array.isArray(s.character) || !validCharacter(s.character)) continue;
+    for (const c of s.character) {
+      if (!usedBy.get(s.id)?.has(c)) errors.push(`passo "${s.id}": listado para ${c}, mas nenhuma peça de ${c} usa`);
+    }
+  }
   return errors;
+}
+
+function validCharacter(c) {
+  if (c === 'todos' || CHARACTERS.includes(c)) return true;
+  return Array.isArray(c) && c.length >= 2 && c.length < CHARACTERS.length &&
+    new Set(c).size === c.length && c.every((x) => CHARACTERS.includes(x));
 }

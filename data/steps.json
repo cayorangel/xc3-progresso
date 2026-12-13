@@ -2,7 +2,10 @@
   {
     "id": "missao-no-want-of-courage",
     "chapter": 3,
-    "character": "todos",
+    "character": [
+      "noah",
+      "sena"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"No Want of Courage\" (Ethel, Colony 4 Canteen, Nv. 17) → Flash Fencer; Noah herda a classe",
     "reason": "Flash Fencer dá Critical Strike (R5) e Cross Impact (R10) ao Noah e Capable Hands (R15) à Sena",
@@ -12,7 +15,10 @@
   {
     "id": "missao-champion-of-the-nopon",
     "chapter": 3,
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói (DLC) \"Champion of the Nopon\" (Ino, Great Idalla Ravine em Dannagh Desert, Nv. 19; aparece desde o começo com o Expansion Pass) → Noponic Champion; Noah herda a classe",
     "reason": "Noponic Champion é a classe final da Mio e dá Tri-Slash (R10) ao Taion",
@@ -22,7 +28,11 @@
   {
     "id": "missao-a-nopons-counsel",
     "chapter": 3,
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"A Nopon's Counsel\" (Riku & Manana, Garf Mine Track, Nv. 24; obrigatória na história) → Yumsmith",
     "reason": "Yumsmith é a classe final do Taion; dá Flashback (R10) à Sena",
@@ -32,7 +42,10 @@
   {
     "id": "missao-where-the-heart-is",
     "chapter": 3,
-    "character": "todos",
+    "character": [
+      "mio",
+      "sena"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"Where The Heart Is\" (Zeon, Colony 4, Nv. 22; requer \"Colony 9 Lately\") → Guardian Commander",
     "reason": "Guardian Commander dá Shield Bash (R10) à Sena",
@@ -282,7 +295,11 @@
   {
     "id": "missao-unwavering-resolve",
     "chapter": 4,
-    "character": "todos",
+    "character": [
+      "eunie",
+      "taion",
+      "sena"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"Unwavering Resolve\" (Isurd, Clearwater Shelf, Nv. 27) → Strategos; Taion herda a classe",
     "reason": "Strategos rank 5 dá Strengthening Gambit a Eunie, Sena, Taion e Mio",
@@ -292,7 +309,10 @@
   {
     "id": "missao-the-wrath-of-ashera",
     "chapter": 4,
-    "character": "todos",
+    "character": [
+      "mio",
+      "sena"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"The Wrath of Ashera\" (Ashera, First Ixia Bridge, Nv. 36) → Lone Exile e a heroína Ashera",
     "reason": "Ashera é a heroína do time final (Defensora); Lone Exile dá Soaring Tempest à Sena",
@@ -392,7 +412,7 @@
   {
     "id": "missao-transparent-dreams",
     "chapter": 5,
-    "character": "todos",
+    "character": "eunie",
     "kind": "missao-heroi",
     "text": "Missão de herói \"Transparent Dreams\" (Fiona, Migrow's Rosary, Nv. 45) → Signifer",
     "reason": "Signifer dá All About Support (R5), Aureole (R1) e Resonant Flag (R10)",
@@ -582,7 +602,11 @@
   {
     "id": "martial-artist-historia",
     "chapter": 6,
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "classe",
     "text": "Martial Artist chega pela história logo no começo do capítulo 6 (Ghondor); Sena herda a classe",
     "reason": "Martial Artist rank 15 dá Frenzied Combo à Sena e ao Taion",
@@ -592,7 +616,12 @@
   {
     "id": "missao-side-story-mio",
     "chapter": 6,
-    "character": "todos",
+    "character": [
+      "mio",
+      "eunie",
+      "taion",
+      "sena"
+    ],
     "kind": "missao-ascensao",
     "text": "Missão \"Side Story: Mio\" (Captocorn Pass, Nv. 50) → Troubadour (Miyabi) e Zephyr até rank 20; Mio herda Troubadour",
     "reason": "Troubadour dá Glittering Melody (R20) a Eunie, Sena, Taion e Mio, e Ring o' Roses (R10) à Eunie",
@@ -632,7 +661,10 @@
   {
     "id": "ethel-amadurecimento",
     "chapter": 6,
-    "character": "todos",
+    "character": [
+      "noah",
+      "sena"
+    ],
     "kind": "missao-ascensao",
     "text": "Com Flash Fencer e Seraph no rank 10, ir ao laboratório de Colony Omega e fazer o amadurecimento da Ethel",
     "reason": "libera Seraph e Flash Fencer até o rank 20",
@@ -792,7 +824,12 @@
   {
     "id": "missao-happiness",
     "chapter": 6,
-    "character": "todos",
+    "character": [
+      "mio",
+      "eunie",
+      "taion",
+      "sena"
+    ],
     "kind": "missao-ascensao",
     "text": "Missão de ascensão \"Happiness\" (Miyabi, Michiba Canteen, Nv. 64; Miyabi no time e alguém com Troubadour rank 10)",
     "reason": "libera Troubadour até o rank 20 → Talent Art Glittering Melody",
@@ -892,7 +929,11 @@
   {
     "id": "missao-knowing-your-family",
     "chapter": 7,
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "missao-ascensao",
     "text": "Missão de ascensão \"Knowing Your Family\" (Ghondor, Ascension Grounds, Nv. 61; alguém com Martial Artist rank 10)",
     "reason": "libera Martial Artist até o rank 15+ → Frenzied Combo",
@@ -1012,7 +1053,7 @@
   {
     "id": "gema-empowered-combo",
     "chapter": "pos",
-    "character": "todos",
+    "character": "noah",
     "kind": "gema",
     "text": "Gema Empowered Combo: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Noah",
@@ -1022,7 +1063,7 @@
   {
     "id": "gema-analyze-weakness",
     "chapter": "pos",
-    "character": "todos",
+    "character": "noah",
     "kind": "gema",
     "text": "Gema Analyze Weakness: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Noah",
@@ -1032,7 +1073,11 @@
   {
     "id": "gema-swelling-blessing",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "noah",
+      "eunie",
+      "lanz"
+    ],
     "kind": "gema",
     "text": "Gema Swelling Blessing: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Noah, Lanz e Eunie",
@@ -1042,7 +1087,11 @@
   {
     "id": "gema-refined-blessing",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "eunie",
+      "taion",
+      "sena"
+    ],
     "kind": "gema",
     "text": "Gema Refined Blessing: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Eunie, Sena e Taion",
@@ -1052,7 +1101,7 @@
   {
     "id": "gema-soothing-breath",
     "chapter": "pos",
-    "character": "todos",
+    "character": "lanz",
     "kind": "gema",
     "text": "Gema Soothing Breath: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Lanz",
@@ -1062,7 +1111,10 @@
   {
     "id": "gema-lifesaving-expertise",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "eunie",
+      "lanz"
+    ],
     "kind": "gema",
     "text": "Gema Lifesaving Expertise: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Lanz e Eunie",
@@ -1072,7 +1124,11 @@
   {
     "id": "gema-doublestrike",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "gema",
     "text": "Gema Doublestrike: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Sena, Taion e Mio",
@@ -1082,7 +1138,11 @@
   {
     "id": "gema-accurate-grace",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "gema",
     "text": "Gema Accurate Grace: fabricar no ponto de descanso e subir ao nível máximo",
     "reason": "usada por Sena, Taion e Mio",
@@ -1092,7 +1152,7 @@
   {
     "id": "acessorio-saturni-rings",
     "chapter": "pos",
-    "character": "todos",
+    "character": "noah",
     "kind": "acessorio",
     "text": "Saturni Rings: baú Legacy of the Seven no centro de Daedal Isle (pular do penhasco do túmulo de Ragemaw Tempeldo); só 1 por jogo",
     "reason": "usado por Noah",
@@ -1102,7 +1162,7 @@
   {
     "id": "acessorio-shackle-ring",
     "chapter": "pos",
-    "character": "todos",
+    "character": "noah",
     "kind": "acessorio",
     "text": "Shackle Ring: inimigos comuns Nv. 90–99, Supply Drop de Daedal Isle, ou baú no Battlescar Ferronis Hulk / Levialord Empireo",
     "reason": "usado por Noah",
@@ -1112,7 +1172,7 @@
   {
     "id": "acessorio-solis-rings",
     "chapter": "pos",
-    "character": "todos",
+    "character": "eunie",
     "kind": "acessorio",
     "text": "Solis Rings: baú Legacy of the Seven em Demihuman Gutter (guardado por King Krawkin e Conqueror Deepwan); só 1 por jogo",
     "reason": "usado por Eunie",
@@ -1122,7 +1182,10 @@
   {
     "id": "acessorio-shield-belt",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "eunie",
+      "lanz"
+    ],
     "kind": "acessorio",
     "text": "Shield Belt: comum na O'Virbus Commissary e Handypon; lendário de Hardshelled Admory ou Prize X-change Blue (precisa de 2)",
     "reason": "usado por Lanz e Eunie",
@@ -1132,7 +1195,11 @@
   {
     "id": "acessorio-break-brooch",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "mio",
+      "taion",
+      "sena"
+    ],
     "kind": "acessorio",
     "text": "Break Brooch: lendário derrotando Blazing Karlos (precisa de 3)",
     "reason": "usado por Sena, Taion e Mio",
@@ -1142,7 +1209,10 @@
   {
     "id": "acessorio-platinum-belt",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "mio",
+      "sena"
+    ],
     "kind": "acessorio",
     "text": "Platinum Belt: comum na O'Virbus Commissary; lendário de Abysmal Rakshmi ou Sharkblade Nedd (precisa de 2)",
     "reason": "usado por Sena e Mio",
@@ -1152,7 +1222,10 @@
   {
     "id": "acessorio-tyrant-ring",
     "chapter": "pos",
-    "character": "todos",
+    "character": [
+      "mio",
+      "sena"
+    ],
     "kind": "acessorio",
     "text": "Tyrant Ring: lendário na Prize X-change Blue, ou de Kilocorn Grandeps / Miraging Yuri (precisa de 2)",
     "reason": "usado por Sena e Mio",
@@ -1162,7 +1235,7 @@
   {
     "id": "acessorio-thermo-headgear",
     "chapter": "pos",
-    "character": "todos",
+    "character": "taion",
     "kind": "acessorio",
     "text": "Thermo Headgear: Peak Caravan, Colony 30 Commissary ou Castle Commissary",
     "reason": "usado por Taion",
@@ -1172,7 +1245,7 @@
   {
     "id": "acessorio-gust-bracelet",
     "chapter": "pos",
-    "character": "todos",
+    "character": "lanz",
     "kind": "acessorio",
     "text": "Gust Bracelet: baú em Thurbin Island; lendário de Profound Hodzuki",
     "reason": "usado por Lanz",

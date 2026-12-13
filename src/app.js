@@ -1,12 +1,18 @@
 import {
   CHARACTERS, loadDone, saveDone, computeProgress, nextStep, groupByChapter,
-  filterSteps, pieceDone, exportProgress, importProgress,
+  filterSteps, pieceDone, stepCharacters, exportProgress, importProgress,
 } from './progress.js';
 
 const NAMES = { noah: 'Noah', mio: 'Mio', eunie: 'Eunie', taion: 'Taion', lanz: 'Lanz', sena: 'Sena', todos: 'Time' };
 const chapterName = (c) => (c === 'pos' ? 'Depois de zerar' : `Capítulo ${c}`);
 const $ = (id) => document.getElementById(id);
 
+// "Noah", "Noah e Sena", "Mio, Taion e Sena" ou "Time".
+function whoName(step) {
+  if (step.character === 'todos') return NAMES.todos;
+  const names = stepCharacters(step).map((c) => NAMES[c]);
+  return names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} e ${names.at(-1)}`;
+}
 const state = { steps: [], team: null, done: new Set(), character: null, hideDone: false };
 
 function el(tag, attrs = {}, ...children) {
@@ -64,7 +70,7 @@ function renderNext() {
   }
   $('next').replaceChildren(el('div', { class: 'next-inner' },
     el('div', { class: 'what' },
-      el('span', { class: 'label' }, `Próximo passo · ${chapterName(step.chapter)} · ${NAMES[step.character]}`),
+      el('span', { class: 'label' }, `Próximo passo · ${chapterName(step.chapter)} · ${whoName(step)}`),
       el('div', {}, step.text),
       el('div', { class: 'reason' }, `Para quê: ${step.reason}`)),
     el('button', { type: 'button', onclick: () => toggle(step.id, true) }, 'Marcar como feito')));
@@ -99,7 +105,7 @@ function renderSteps() {
         const isDone = state.done.has(s.id);
         return el('div', { class: `step${isDone ? ' done' : ''}` },
           el('input', { type: 'checkbox', id, checked: isDone, onchange: (e) => toggle(s.id, e.target.checked) }),
-          el('span', { class: `who${s.character === 'todos' ? ' todos' : ''}` }, NAMES[s.character]),
+          el('span', { class: `who${stepCharacters(s).length > 1 ? ' todos' : ''}` }, whoName(s)),
           el('label', { for: id },
             el('span', { class: 'text' }, s.text),
             s.status === 'a-conferir' ? el('span', { class: 'pending' }, 'a conferir') : null,

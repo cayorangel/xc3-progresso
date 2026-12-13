@@ -31,6 +31,18 @@ test('dados válidos não têm erros', () => {
 test('id repetido', () => assert.ok(has(validateData([okStep(), okStep()], okTeam()), 'id repetido')));
 test('capítulo inválido', () => assert.ok(has(validateData([okStep({ chapter: 8 })], okTeam()), 'capítulo inválido')));
 test('personagem inválido', () => assert.ok(has(validateData([okStep({ character: 'melia' })], okTeam()), 'personagem inválido')));
+test('lista de personagens: válida com 2 a 5 nomes distintos', () => {
+  const shared = okTeam();
+  shared.members.find((m) => m.character === 'sena').pieces[0].stepIds = ['cap1-noah-x'];
+  assert.deepEqual(validateData([okStep({ character: ['noah', 'sena'] })], shared), []);
+  assert.ok(has(validateData([okStep({ character: ['noah'] })], okTeam()), 'personagem inválido'));
+  assert.ok(has(validateData([okStep({ character: ['noah', 'noah'] })], okTeam()), 'personagem inválido'));
+  assert.ok(has(validateData([okStep({ character: ['noah', 'melia'] })], okTeam()), 'personagem inválido'));
+});
+test('passo listado para quem não precisa dele', () => {
+  const steps = [okStep({ character: ['noah', 'sena'] })];
+  assert.ok(has(validateData(steps, okTeam()), 'nenhuma peça de sena usa'));
+});
 test('tipo inválido', () => assert.ok(has(validateData([okStep({ kind: 'x' })], okTeam()), 'tipo inválido')));
 test('sem fonte', () => {
   assert.ok(has(validateData([okStep({ source: '' })], okTeam()), 'sem fonte'));

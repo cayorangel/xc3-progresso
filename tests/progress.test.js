@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   CHARACTERS, CHAPTERS, loadDone, saveDone, computeProgress, nextStep,
-  groupByChapter, filterSteps, pieceDone, exportProgress, importProgress,
+  groupByChapter, filterSteps, pieceDone, exportProgress, importProgress, stepCharacters,
 } from '../src/progress.js';
 
 const steps = [
@@ -10,6 +10,7 @@ const steps = [
   { id: 'b', chapter: 1, character: 'sena' },
   { id: 'c', chapter: 2, character: 'todos' },
   { id: 'd', chapter: 'pos', character: 'mio' },
+  { id: 'e', chapter: 'pos', character: ['noah', 'sena'] },
 ];
 
 function memoryStorage(initial = {}) {
@@ -22,27 +23,34 @@ test('constantes', () => {
   assert.deepEqual(CHAPTERS, [1, 2, 3, 4, 5, 6, 7, 'pos']);
 });
 
-test('computeProgress ignora ids que sumiram e conta "todos" só no total', () => {
+test('computeProgress ignora ids que sumiram; passo compartilhado conta para cada um que precisa', () => {
   const p = computeProgress(steps, new Set(['a', 'c', 'sumiu']));
   assert.equal(p.done, 2);
-  assert.equal(p.total, 4);
-  assert.deepEqual(p.byCharacter.noah, { done: 1, total: 1 });
-  assert.deepEqual(p.byCharacter.sena, { done: 0, total: 1 });
-  assert.deepEqual(p.byCharacter.taion, { done: 0, total: 0 });
+  assert.equal(p.total, 5);
+  assert.deepEqual(p.byCharacter.noah, { done: 2, total: 3 });
+  assert.deepEqual(p.byCharacter.sena, { done: 1, total: 3 });
+  assert.deepEqual(p.byCharacter.taion, { done: 1, total: 1 });
+});
+
+test('stepCharacters: um, lista ou "todos"', () => {
+  assert.deepEqual(stepCharacters({ character: 'mio' }), ['mio']);
+  assert.deepEqual(stepCharacters({ character: ['noah', 'sena'] }), ['noah', 'sena']);
+  assert.deepEqual(stepCharacters({ character: 'todos' }), CHARACTERS);
 });
 
 test('nextStep devolve o primeiro pendente ou null', () => {
   assert.equal(nextStep(steps, new Set(['a'])).id, 'b');
-  assert.equal(nextStep(steps, new Set(['a', 'b', 'c', 'd'])), null);
+  assert.equal(nextStep(steps, new Set(['a', 'b', 'c', 'd', 'e'])), null);
 });
 
 test('groupByChapter mantém a ordem dos capítulos', () => {
   assert.deepEqual(groupByChapter(steps).map((g) => g.chapter), [1, 2, 'pos']);
 });
 
-test('filterSteps por personagem inclui "todos" e esconde feitos', () => {
-  assert.deepEqual(filterSteps(steps, { character: 'sena' }, new Set()).map((s) => s.id), ['b', 'c']);
-  assert.deepEqual(filterSteps(steps, { character: 'sena', hideDone: true }, new Set(['c'])).map((s) => s.id), ['b']);
+test('filterSteps por personagem inclui "todos" e os compartilhados com ele, e esconde feitos', () => {
+  assert.deepEqual(filterSteps(steps, { character: 'sena' }, new Set()).map((s) => s.id), ['b', 'c', 'e']);
+  assert.deepEqual(filterSteps(steps, { character: 'mio' }, new Set()).map((s) => s.id), ['c', 'd']);
+  assert.deepEqual(filterSteps(steps, { character: 'sena', hideDone: true }, new Set(['c', 'e'])).map((s) => s.id), ['b']);
 });
 
 test('pieceDone exige todos os passos e lista não vazia', () => {
