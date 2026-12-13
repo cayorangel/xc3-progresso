@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "character": "noah",
+      "class": "Seraph",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    },
+    {
+      "character": "mio",
+      "class": "Yumsmith",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    },
+    {
+      "character": "eunie",
+      "class": "War Medic",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    },
+    {
+      "character": "taion",
+      "class": "Lifesage",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    },
+    {
+      "character": "lanz",
+      "class": "Soulhacker",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    },
+    {
+      "character": "sena",
+      "class": "Ogre",
+      "build": "",
+      "role": "",
+      "rating": "",
+      "pieces": []
+    }
+  ],
+  "hero": {
+    "name": "",
+    "class": "",
+    "reason": "",
+    "status": "a-conferir"
+  },
+  "notes": []
+}
