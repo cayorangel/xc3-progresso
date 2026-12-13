@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XC3 — Rumo ao time final</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="title">
+      <h1>Rumo ao time final</h1>
+      <p class="sub">Xenoblade Chronicles 3 · montagens do guia de pós-jogo da comunidade, sem DLC</p>
+    </div>
+    <div class="overall" id="overall"></div>
+    <div class="io">
+      <button type="button" id="export">Exportar progresso</button>
+      <label class="button" for="import">Importar progresso</label>
+      <input type="file" id="import" accept="application/json,.json" hidden>
+    </div>
+  </header>
+
+  <section class="clocks" id="clocks" aria-label="Progresso por personagem"></section>
+
+  <section class="next" id="next" aria-live="polite"></section>
+  <p class="message" id="message" role="status" hidden></p>
+
+  <main class="layout">
+    <section class="steps" aria-labelledby="steps-h">
+      <div class="steps-head">
+        <h2 id="steps-h">Passos, na ordem da história</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar por personagem"></div>
+        <label class="hide-done"><input type="checkbox" id="hide-done"> Esconder feitos</label>
+      </div>
+      <div id="chapters"></div>
+    </section>
+
+    <aside class="team" aria-labelledby="team-h">
+      <h2 id="team-h">Time final</h2>
+      <div id="team"></div>
+    </aside>
+  </main>
+
+  <footer class="credits">
+    Montagens: <a href="https://docs.google.com/document/d/1jk31xdLvfPrOjoQtGr-6PRH_4Cd2B_k_dFGSS6vSJ1g/mobilebasic">Xenoblade Chronicles 3 Postgame Combat: Guide and Mechanics</a> (beta382 e Discord do Xenoblade).
+    Classes, missões e itens: <a href="https://xenoblade.fandom.com/wiki/Xenoblade_Chronicles_3">Xenoblade Wiki</a>.
+    O progresso fica salvo só neste navegador.
+  </footer>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
