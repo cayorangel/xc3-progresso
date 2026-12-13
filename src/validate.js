@@ -7,6 +7,7 @@ const STATUSES = ['confirmado', 'a-conferir'];
 export function validateData(steps, team) {
   const errors = [];
   const ids = new Set();
+  const owner = new Map(steps.map((s) => [s.id, s.character]));
   for (const s of steps) {
     const where = `passo "${s.id}"`;
     if (ids.has(s.id)) errors.push(`${where}: id repetido`);
@@ -28,6 +29,9 @@ export function validateData(steps, team) {
     for (const p of m.pieces ?? []) {
       for (const id of p.stepIds ?? []) {
         if (!ids.has(id)) errors.push(`${m.character} / ${p.name}: passo inexistente (${id})`);
+        else if (owner.get(id) !== m.character && owner.get(id) !== 'todos') {
+          errors.push(`${m.character} / ${p.name}: passo de outro personagem (${id}) — marque-o como "todos"`);
+        }
       }
     }
   }

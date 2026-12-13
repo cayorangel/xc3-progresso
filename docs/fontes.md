@@ -13,8 +13,11 @@ Lido em 13/12/2026 pelo navegador do canvas do Maestri. A wiki (Fandom) recusa l
 
 ## Hipóteses do design
 - **Dois personagens com a mesma classe:** não confirmei. Não importa para este time, porque as 6 classes são diferentes (o validador recusa classe repetida).
-- **Aptidão:** a wiki mostra a nota em imagem, mas mostra o CP que cada personagem precisa para liberar a classe. Usei o CP no lugar da nota. Por isso Mio e Taion trocaram de classe (veja as notas em `data/team.json`).
-- **Herói:** Ashera (Lone Exile), porque o time não tem Defensor e várias montagens do guia pedem um "Defensor de fachada" para as condições da IA.
+- **Aptidão:** a wiki mostra a nota em imagem, mas mostra o CP que cada personagem precisa para liberar a classe. Usei o CP no lugar da nota. As escolhas estão explicadas nas notas de `data/team.json`.
+- **Herói:** Nia (Lifesage), para cura extra. A Defensora do time agora é a Mio (Noponic Champion).
+
+## DLC (13/12/2026)
+O Cayo tem todas as DLCs. Com isso entraram Lapidarist (Eunie: Flagger com cura ★★★★★ e Beaming Edge), Noponic Champion (Mio: suporte de combo e Defensora) e Tri-Slash (Taion). Fontes: páginas Lapidarist e Noponic_Champion da wiki, e as montagens das duas classes no guia.
 
 ## Onde os passos foram encaixados (escolha minha)
 - O capítulo de cada passo é o capítulo em que a classe ou a missão fica disponível, segundo a wiki.

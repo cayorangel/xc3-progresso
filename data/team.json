@@ -210,20 +210,20 @@
     },
     {
       "character": "eunie",
-      "class": "War Medic",
+      "class": "Lapidarist",
       "build": "AI Buffer / Flagger",
-      "role": "Flagger (passa os buffs com Resonant Flag) e cura",
-      "rating": "Cura ★★★☆☆ · Utilidade ★★★★★",
+      "role": "Flagger (passa os buffs com Resonant Flag) e cura; dá Beaming Edge ao time",
+      "rating": "Cura ★★★★★ · Utilidade ★★★★☆",
       "pieces": [
         {
           "type": "classe",
-          "name": "War Medic rank 20",
+          "name": "Lapidarist rank 20 (Beaming Edge no R15)",
           "stepIds": [
-            "missao-the-kind-right-hand",
-            "eunie-war-medic-liberar",
-            "eunie-war-medic-r10",
-            "missao-im-a-mechanic",
-            "eunie-war-medic-r20"
+            "missao-lapidarist-extraordinaire",
+            "eunie-lapidarist-liberar",
+            "eunie-lapidarist-r10",
+            "missao-for-the-sake-of-keepsakes",
+            "eunie-lapidarist-r20"
           ]
         },
         {
@@ -301,6 +301,13 @@
           "name": "Lifesaving Expertise",
           "stepIds": [
             "gema-lifesaving-expertise"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Solis Rings",
+          "stepIds": [
+            "acessorio-solis-rings"
           ]
         },
         {
@@ -477,10 +484,11 @@
         },
         {
           "type": "master-art",
-          "name": "Crimson Lance (Seraph R10) — no lugar de Tri-Slash (DLC)",
+          "name": "Tri-Slash (Noponic Champion R10)",
           "stepIds": [
-            "missao-a-twist-of-fate",
-            "taion-seraph-r10"
+            "missao-champion-of-the-nopon",
+            "taion-noponic-champion-liberar",
+            "taion-noponic-champion-r10"
           ]
         },
         {
@@ -540,19 +548,20 @@
     },
     {
       "character": "mio",
-      "class": "Lifesage",
-      "build": "AI Healer",
-      "role": "Cura principal",
-      "rating": "Cura ★★★★★ · Utilidade ★★☆☆☆",
+      "class": "Noponic Champion",
+      "build": "AI Combo",
+      "role": "Suporte de combo e Defensora do time",
+      "rating": "Utilidade ★★★★★",
       "pieces": [
         {
           "type": "classe",
-          "name": "Lifesage rank 20",
+          "name": "Noponic Champion rank 20",
           "stepIds": [
-            "lifesage-hall-of-the-serene",
-            "mio-lifesage-r10",
-            "missao-grasping-my-future",
-            "mio-lifesage-r20"
+            "missao-champion-of-the-nopon",
+            "mio-noponic-champion-liberar",
+            "mio-noponic-champion-r10",
+            "missao-the-hope-of-noponkind",
+            "mio-noponic-champion-r20"
           ]
         },
         {
@@ -567,90 +576,115 @@
         },
         {
           "type": "master-art",
-          "name": "Advanced Cooldown (War Medic R10)",
+          "name": "Shield Bash (Guardian Commander R10)",
           "stepIds": [
-            "missao-the-kind-right-hand",
-            "mio-war-medic-liberar",
-            "mio-war-medic-r10"
+            "missao-where-the-heart-is",
+            "mio-guardian-commander-liberar",
+            "mio-guardian-commander-r10"
           ]
         },
         {
           "type": "master-art",
-          "name": "Multi Blast (War Medic R1)",
+          "name": "Soaring Tempest (Lone Exile R10)",
           "stepIds": [
-            "missao-the-kind-right-hand",
-            "mio-war-medic-liberar"
+            "missao-the-wrath-of-ashera",
+            "mio-lone-exile-liberar",
+            "mio-lone-exile-r10"
+          ]
+        },
+        {
+          "type": "master-art",
+          "name": "Flashback (Yumsmith R10)",
+          "stepIds": [
+            "missao-a-nopons-counsel",
+            "mio-yumsmith-liberar",
+            "mio-yumsmith-r10"
           ]
         },
         {
           "type": "master-skill",
-          "name": "All About Support (Signifer R5)",
+          "name": "Frenzied Combo (Martial Artist R15)",
           "stepIds": [
-            "missao-transparent-dreams",
-            "mio-signifer-liberar",
-            "mio-signifer-r5"
+            "martial-artist-historia",
+            "mio-martial-artist-liberar",
+            "missao-knowing-your-family",
+            "mio-martial-artist-r15"
           ]
         },
         {
           "type": "master-skill",
-          "name": "Strengthening Gambit (Strategos R5)",
+          "name": "Abundant Oceans (Lifesage R15) — flex",
           "stepIds": [
-            "missao-unwavering-resolve",
-            "mio-strategos-liberar",
-            "mio-strategos-r5"
+            "lifesage-hall-of-the-serene",
+            "mio-lifesage-r10",
+            "missao-grasping-my-future",
+            "mio-lifesage-r15"
+          ]
+        },
+        {
+          "type": "master-skill",
+          "name": "Swiftsong (Troubadour R15) — flex",
+          "stepIds": [
+            "missao-side-story-mio",
+            "mio-troubadour-r10",
+            "missao-happiness",
+            "mio-troubadour-r15"
           ]
         },
         {
           "type": "gema",
-          "name": "Refined Blessing",
+          "name": "Doublestrike",
           "stepIds": [
-            "gema-refined-blessing"
+            "gema-doublestrike"
           ]
         },
         {
           "type": "gema",
-          "name": "Soothing Breath",
+          "name": "Accurate Grace",
           "stepIds": [
-            "gema-soothing-breath"
-          ]
-        },
-        {
-          "type": "gema",
-          "name": "Lifesaving Expertise",
-          "stepIds": [
-            "gema-lifesaving-expertise"
+            "gema-accurate-grace"
           ]
         },
         {
           "type": "acessorio",
-          "name": "Solis Rings",
+          "name": "Break Brooch",
           "stepIds": [
-            "acessorio-solis-rings"
+            "acessorio-break-brooch"
           ]
         },
         {
           "type": "acessorio",
-          "name": "Shield Belt",
+          "name": "Platinum Belt",
           "stepIds": [
-            "acessorio-shield-belt"
+            "acessorio-platinum-belt"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Tyrant Ring",
+          "stepIds": [
+            "acessorio-tyrant-ring"
           ]
         }
       ]
     }
   ],
   "hero": {
-    "name": "Ashera",
-    "class": "Lone Exile",
-    "reason": "O time não tem Defensor, e o guia recomenda um Defensor \"de fachada\" para as condições da IA (campos, Heal Soul do Soulhacker). Ashera é a Defensora com melhor sobrevivência no guia (Lone Exile: Sobrevivência ★★★★★).",
+    "name": "Nia",
+    "class": "Lifesage",
+    "reason": "O guia recomenda um herói de suporte para cobrir o que falta no time. Sem um curandeiro dedicado (a Lapidarist cura, mas também é Flagger), a Nia traz a cura mais forte do jogo. Entra depois de zerar, no Hall of the Serene; até lá, use qualquer herói de suporte.",
     "status": "confirmado"
   },
   "notes": [
-    "Time escolhido a partir das notas do guia (seção Class Builds) seguindo a receita da seção Party Building: 1 atacante, 1 Buffer Soulhacker, 1 Flagger, 1 fonte de Awakening (o Seraph) e suportes de combo.",
-    "Troca 1: Mio ficou com Lifesage e Taion com Yumsmith (o design dizia o contrário). Mio é a herdeira do Lifesage (vem liberada na hora) e Taion libera Yumsmith com 3.400 CP, contra 4.250 da Mio.",
-    "Troca 2: Tri-Slash (Master Art do guia para o Yumsmith AI Combo) é do DLC; no lugar entrou Crimson Lance (Seraph R10), que o guia lista como Master Art de suporte de combo, e o Taion é o herdeiro do Seraph.",
-    "Só existe um Solis Rings por jogo: vai para a Mio (cura principal). A Eunie usa o espaço livre.",
+    "Considera todas as DLCs (pedido do Cayo em 13/12/2026).",
+    "Time escolhido a partir das notas do guia (seção Class Builds), seguindo a receita da seção Party Building: 1 atacante, 1 Buffer Soulhacker, 1 Flagger, 1 fonte de Awakening (o Seraph) e até 3 suportes de combo.",
+    "Com DLC, a Lapidarist AI Buffer / Flagger (cura ★★★★★) substitui o War Medic (cura ★★★) e ainda traz Beaming Edge, uma das três habilidades de time mais valiosas segundo o guia. Ficou com a Eunie, que o guia aponta como a melhor em suporte com cura.",
+    "O Noponic Champion é Defensor: resolve a falta de Defensor que várias montagens de IA pedem. A Mio ocupa o espaço livre de habilidades com Abundant Oceans (ela é a herdeira do Lifesage) e Swiftsong (herdeira do Troubadour), as outras duas habilidades de time mais valiosas.",
+    "Taion ficou com Yumsmith porque libera a classe com menos CP (3.400) que a Mio (4.250). Tri-Slash vem do Noponic Champion rank 10.",
+    "Só existe um Solis Rings por jogo: vai para a Eunie, que é quem cura.",
     "Capable Hands: o guia diz que um usuário de Glittering Melody precisa dela; ficou com a Sena, que libera Flash Fencer mais barato (2.475 CP).",
     "Observação: o Noah é quem mais demora para liberar o Seraph (6.915 CP). Mantido porque o guia diz que o Noah é o atacante mais equilibrado; a aptidão só muda a velocidade, não a força.",
-    "Gemas: cada gema é fabricada uma vez e todos podem usar."
+    "Gemas: cada gema é fabricada uma vez e todos podem usar.",
+    "Passos de que mais de um personagem precisa aparecem como \"Time\" e entram em qualquer filtro."
   ]
 }

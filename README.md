@@ -1,6 +1,6 @@
 # XC3 — Rumo ao time final
 
-Página para acompanhar um save novo de **Xenoblade Chronicles 3** até o time final de pós-jogo, montado com base no guia da comunidade. Ela mostra:
+Página para acompanhar um save novo de **Xenoblade Chronicles 3** até o time final de pós-jogo, montado com base no guia da comunidade, considerando todas as DLCs. Ela mostra:
 
 - **o time final:** os 6 personagens, cada um com classe, montagem, Master Arts, Master Skills, gemas e acessórios, mais o herói;
 - **a lista de passos na ordem da história**, cada um com o motivo e a fonte: missões de herói, missões de ascensão, ranks, almas do Soulhacker, gemas e acessórios;

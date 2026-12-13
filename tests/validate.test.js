@@ -15,7 +15,7 @@ function okTeam(over = {}) {
   return {
     members: CHARACTERS.map((c, i) => ({
       character: c, class: CLASSES[i], build: 'b', role: 'r', rating: 'x',
-      pieces: [{ type: 'classe', name: CLASSES[i], stepIds: ['cap1-noah-x'] }],
+      pieces: [{ type: 'classe', name: CLASSES[i], stepIds: c === 'noah' ? ['cap1-noah-x'] : [] }],
     })),
     hero: { name: 'h', class: 'Troubadour', reason: 'r', status: 'confirmado' },
     notes: [],
@@ -52,4 +52,11 @@ test('classe repetida', () => {
   const team = okTeam();
   team.members[1].class = team.members[0].class;
   assert.ok(has(validateData([okStep()], team), 'classe repetida'));
+});
+
+test('peça depende de passo marcado para outro personagem', () => {
+  const steps = [okStep(), okStep({ id: 'so-da-sena', character: 'sena' })];
+  const team = okTeam();
+  team.members[0].pieces[0].stepIds = ['so-da-sena']; // peça do Noah
+  assert.ok(has(validateData(steps, team), 'passo de outro personagem'));
 });
