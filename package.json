@@ -1,0 +1,9 @@
+{
+  "name": "xc3-progresso",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-data.mjs"
+  }
+}
