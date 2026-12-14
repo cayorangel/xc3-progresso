@@ -13,14 +13,9 @@
   <header class="top">
     <div class="title">
       <h1>Rumo ao time final</h1>
-      <p class="sub">Xenoblade Chronicles 3 · montagens do guia de pós-jogo da comunidade, com todas as DLCs</p>
+      <p class="sub">Xenoblade Chronicles 3, com as montagens do guia de pós-jogo da comunidade e todas as DLCs</p>
     </div>
     <div class="overall" id="overall"></div>
-    <div class="io">
-      <button type="button" id="export">Exportar progresso</button>
-      <label class="button" for="import">Importar progresso</label>
-      <input type="file" id="import" accept="application/json,.json" hidden>
-    </div>
   </header>
 
   <section class="clocks" id="clocks" aria-label="Progresso por personagem"></section>
@@ -35,6 +30,7 @@
         <div class="filters" id="filters" role="group" aria-label="Filtrar por personagem"></div>
         <label class="hide-done"><input type="checkbox" id="hide-done"> Esconder feitos</label>
       </div>
+      <div class="piece-banner" id="piece-banner" hidden></div>
       <div id="chapters"></div>
     </section>
 
@@ -45,9 +41,14 @@
   </main>
 
   <footer class="credits">
+    <div class="io">
+      <span>O progresso fica salvo só neste navegador. Para levar a outro computador:</span>
+      <button type="button" id="export">Exportar progresso</button>
+      <label class="button" for="import">Importar progresso</label>
+      <input type="file" id="import" accept="application/json,.json" hidden>
+    </div>
     Montagens: <a href="https://docs.google.com/document/d/1jk31xdLvfPrOjoQtGr-6PRH_4Cd2B_k_dFGSS6vSJ1g/mobilebasic">Xenoblade Chronicles 3 Postgame Combat: Guide and Mechanics</a> (beta382 e Discord do Xenoblade).
     Classes, missões e itens: <a href="https://xenoblade.fandom.com/wiki/Xenoblade_Chronicles_3">Xenoblade Wiki</a>.
-    O progresso fica salvo só neste navegador.
   </footer>
 
   <script type="module" src="src/app.js"></script>

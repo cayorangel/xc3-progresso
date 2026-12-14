@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   CHARACTERS, CHAPTERS, loadDone, saveDone, computeProgress, nextStep,
-  groupByChapter, filterSteps, pieceDone, exportProgress, importProgress, stepCharacters,
+  groupByChapter, filterSteps, pieceDone, exportProgress, importProgress, stepCharacters, pieceProgress,
 } from '../src/progress.js';
 
 const steps = [
@@ -74,4 +74,14 @@ test('importProgress aceita exportação e ignora ids desconhecidos', () => {
 test('importProgress recusa texto inválido', () => {
   assert.throws(() => importProgress('oi', steps), /Arquivo de progresso inválido/);
   assert.throws(() => importProgress('{"app":"outro","done":[]}', steps), /Arquivo de progresso inválido/);
+});
+
+test('filterSteps por peça mostra só os passos dela', () => {
+  assert.deepEqual(filterSteps(steps, { stepIds: ['d', 'a'] }, new Set()).map((s) => s.id), ['a', 'd']);
+  assert.deepEqual(filterSteps(steps, { stepIds: ['d', 'a'], hideDone: true }, new Set(['a'])).map((s) => s.id), ['d']);
+});
+
+test('pieceProgress conta passos feitos da peça', () => {
+  assert.deepEqual(pieceProgress({ stepIds: ['a', 'b', 'sumiu'] }, new Set(['a'])), { done: 1, total: 3 });
+  assert.deepEqual(pieceProgress({ stepIds: [] }, new Set()), { done: 0, total: 0 });
 });

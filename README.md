@@ -18,6 +18,7 @@ O progresso fica salvo no navegador. Para guardar uma cópia ou levar para outro
 ## Corrigir ou acrescentar passos
 1. Edite `data/steps.json` (os passos, na ordem em que se joga) ou `data/team.json` (o time e as peças de cada personagem).
 2. Rode `npm run validate`. Ele recusa id repetido, capítulo ou personagem inválido, passo sem fonte e peça que aponta para um passo que não existe.
+   O texto do passo segue o formato dos que já existem (ex.: `Noah: liberar X (...)`, `Missão de herói "Nome" (Herói, Local, Nv. N; requer "Outra") → Classe`): a página usa isso para separar título, nível e requisito, e `npm test` reclama se algum título ficar longo demais.
    No campo `character` de um passo vale um nome (`"noah"`), uma lista de quem precisa dele (`["noah", "sena"]`) ou `"todos"`. Cada nome da lista precisa ter uma peça que usa o passo.
 3. Rode `npm test` para testar a lógica.
 

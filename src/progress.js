@@ -51,14 +51,20 @@ export function groupByChapter(steps) {
     .filter((g) => g.steps.length > 0);
 }
 
-export function filterSteps(steps, { character, hideDone } = {}, done) {
+// Filtra por personagem ou pelos passos de uma peça (stepIds), e esconde feitos.
+export function filterSteps(steps, { character, stepIds, hideDone } = {}, done) {
   return steps.filter((s) =>
     (!character || stepCharacters(s).includes(character)) &&
+    (!stepIds || stepIds.includes(s.id)) &&
     (!hideDone || !done.has(s.id)));
 }
 
 export function pieceDone(piece, done) {
   return piece.stepIds.length > 0 && piece.stepIds.every((id) => done.has(id));
+}
+
+export function pieceProgress(piece, done) {
+  return { done: piece.stepIds.filter((id) => done.has(id)).length, total: piece.stepIds.length };
 }
 
 export function exportProgress(done) {
