@@ -358,9 +358,9 @@
         },
         {
           "type": "acessorio",
-          "name": "Devotional Necklace",
+          "name": "Fraternal Badge",
           "stepIds": [
-            "acessorio-devotional-necklace"
+            "acessorio-fraternal-badge"
           ]
         }
       ]
@@ -675,12 +675,11 @@
         },
         {
           "type": "master-skill",
-          "name": "Abundant Oceans (Lifesage R15) — flex",
+          "name": "Protector's Pride (Guardian Commander R5)",
           "stepIds": [
-            "lifesage-hall-of-the-serene",
-            "mio-lifesage-r10",
-            "missao-grasping-my-future",
-            "mio-lifesage-r15"
+            "missao-where-the-heart-is",
+            "mio-guardian-commander-liberar",
+            "mio-guardian-commander-r5"
           ]
         },
         {
@@ -747,9 +746,10 @@
     "pieces": [
       {
         "type": "classe",
-        "name": "Lifesage rank 20",
+        "name": "Lifesage rank 20 (Abundant Oceans para o time)",
         "stepIds": [
           "lifesage-hall-of-the-serene",
+          "mio-lifesage-r10",
           "missao-grasping-my-future"
         ]
       },
@@ -780,9 +780,9 @@
       },
       {
         "type": "acessorio",
-        "name": "Devotional Necklace",
+        "name": "Fraternal Badge",
         "stepIds": [
-          "acessorio-devotional-necklace"
+          "acessorio-fraternal-badge"
         ]
       },
       {
@@ -796,16 +796,20 @@
   },
   "notes": [
     "Considera todas as DLCs (pedido do Cayo em 13/12/2026).",
+    "Entre as opções do guia, vale o desempenho, não o trabalho para conseguir (pedido do Cayo em 17/12/2026).",
     "Time escolhido a partir das notas do guia (seção Class Builds), seguindo a receita da seção Party Building: 1 atacante, 1 Buffer Soulhacker, 1 Flagger, 1 fonte de Awakening (o Seraph) e até 3 suportes de combo.",
     "Com DLC, a Lapidarist AI Buffer / Flagger (cura ★★★★★) substitui o War Medic (cura ★★★) e ainda traz Beaming Edge, uma das três habilidades de time mais valiosas segundo o guia. Ficou com a Eunie, que o guia aponta como a melhor em suporte com cura.",
-    "O Noponic Champion é Defensor: resolve a falta de Defensor que várias montagens de IA pedem. A Mio ocupa o espaço livre de habilidades com Abundant Oceans (ela é a herdeira do Lifesage) e Swiftsong (herdeira do Troubadour), as outras duas habilidades de time mais valiosas.",
-    "Taion ficou com Yumsmith porque libera a classe com menos CP (3.400) que a Mio (4.250). Tri-Slash vem do Noponic Champion rank 10.",
+    "O Noponic Champion é Defensor: resolve a falta de Defensor que várias montagens de IA pedem. A Mio leva Swiftsong (precisão para o time todo) e Protector's Pride (recarga). Abundant Oceans vem da Nia e não acumula; se jogar sem a Nia, vale pôr Abundant Oceans na Mio no lugar de Protector's Pride.",
+    "Taion fica com Yumsmith e Mio com Noponic Champion: ele tem a maior Destreza dos seis (acerta mais os golpes de combo) e ela tem mais HP que ele para a classe de Defensor. Tri-Slash vem do Noponic Champion rank 10.",
     "Só existe um Solis Rings por jogo: vai para a Eunie, que é quem cura.",
-    "Capable Hands: o guia diz que um usuário de Glittering Melody precisa dela; ficou com a Sena, que libera Flash Fencer mais barato (2.475 CP).",
-    "Observação: o Noah é quem mais demora para liberar o Seraph (6.915 CP). Mantido porque o guia diz que o Noah é o atacante mais equilibrado; a aptidão só muda a velocidade, não a força.",
+    "Capable Hands: o guia diz que um usuário de Glittering Melody precisa dela, para começar a luta com a Talent Art carregada. Fica com a Sena, que já tem Strengthening Gambit e Refined Blessing para a pausa dos buffs durar o máximo.",
+    "Noah é o atacante porque o guia o aponta como o mais equilibrado para isso; a Sena só o supera quando a precisão não é problema.",
     "Gemas: cada gema é fabricada uma vez e todos podem usar.",
-    "Espaços que o guia deixa livres (Flex), preenchidos com opções da lista dele, pelo caminho mais barato: Cypher Edge no Noah (já vem com a classe inicial), Essence of Ether na Eunie (ela libera Royal Summoner com menos CP que Mio, Taion e Sena; mais dano para o time todo), Protector's Pride no Taion, Systematic Defense no Lanz e Steady Striker na Mio.",
-    "Nia: o guia usa Solis Rings e Shield Belt na Lifesage; como só existe um Solis Rings e ele está com a Eunie, a Nia leva Devotional Necklace e Immaculate Necklace, as opções do guia para quem revive e cura.",
+    "Cypher Edge no Noah: é a primeira opção do guia para o espaço livre e aumenta a taxa de crítico, que a Beaming Edge da Eunie torna ainda mais forte.",
+    "Essence of Ether na Eunie: +30% de dano para o time todo, a única habilidade de time que faltava além das três mais valiosas. Para de valer se quem a usa cair, e a Eunie é bem protegida com o Shield Belt.",
+    "Recarga: Protector's Pride (Mio e Taion), Systematic Defense (Lanz) e Fraternal Badge (Eunie e Nia) aceleram as artes enquanto o inimigo mira alguém que não é Defensor, o normal com o Noah atacando. Cada um leva só um deles, porque o guia avisa que recarga demais, somada ao Awakening, trava a IA nas mesmas artes.",
+    "Sempre que der, troque um acessório por um fabricado pela Masha com o mesmo efeito e bons atributos extras: o guia recomenda isso para todas as montagens. Só cabe um fabricado por personagem.",
+    "Nia: o guia usa Solis Rings e Shield Belt na Lifesage; como só existe um Solis Rings e ele está com a Eunie, a Nia leva Fraternal Badge (cura com mais frequência) e Immaculate Necklace (cura mais forte).",
     "Cada passo mostra quem precisa dele (ex.: \"Noah e Sena\") e só aparece no filtro dessas pessoas; \"Time\" é o que serve aos seis."
   ]
 }

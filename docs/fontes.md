@@ -21,7 +21,7 @@ O Cayo tem todas as DLCs. Com isso entraram Lapidarist (Eunie: Flagger com cura 
 
 ## Espaços de equipamento e herói (17/12/2026)
 - Cada personagem usa 3 Master Skills, 3 gemas e 3 acessórios; o 2º e o 3º espaço abrem por nível (Master Skill e acessório: 30 e 50). Páginas Skill_(XC3) e Accessory_(XC3) da wiki. O validador exige os 3.
-- Os espaços "Flex" do guia foram preenchidos com opções da lista dele. A escolha entre as opções é minha e está explicada nas notas de `data/team.json`.
+- Os espaços "Flex" do guia foram preenchidos com opções da lista dele. A escolha entre as opções é minha, por desempenho e não por facilidade (pedido do Cayo), e está explicada nas notas de `data/team.json`.
 - Herói: o guia (Party Building) diz que não usa Master Arts, Master Skills nem gemas escolhidas. A wiki diz que os acessórios dele só mudam depois de zerar (Accessory_(XC3)) e lista as gemas fixas da Nia (página Nia).
 - Acessório do Noah: o guia recomenda "Damage Up Per Buff" ao atacante de um time com Flagger (seção Lapidarist). É fabricado pela Masha.
 

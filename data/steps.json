@@ -49,7 +49,7 @@
     ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"Where The Heart Is\" (Zeon, Colony 4, Nv. 22; requer \"Colony 9 Lately\") → Guardian Commander",
-    "reason": "Guardian Commander dá Shield Bash (R10) à Mio e à Sena e Protector's Pride (R5) ao Taion",
+    "reason": "Guardian Commander dá Shield Bash (R10) à Mio e à Sena e Protector's Pride (R5) à Mio e ao Taion",
     "source": "https://xenoblade.fandom.com/wiki/Hero_Quest",
     "status": "confirmado"
   },
@@ -200,6 +200,16 @@
     "kind": "classe",
     "text": "Mio: liberar Guardian Commander (4.250 CP — lute com o herói da classe no time ou com alguém usando Guardian Commander)",
     "reason": "Shield Bash da Mio",
+    "source": "https://xenoblade.fandom.com/wiki/Guardian_Commander",
+    "status": "confirmado"
+  },
+  {
+    "id": "mio-guardian-commander-r5",
+    "chapter": 3,
+    "character": "mio",
+    "kind": "rank",
+    "text": "Mio: Guardian Commander rank 5",
+    "reason": "Master Skill Protector's Pride da Mio",
     "source": "https://xenoblade.fandom.com/wiki/Guardian_Commander",
     "status": "confirmado"
   },
@@ -1017,10 +1027,10 @@
   {
     "id": "lifesage-hall-of-the-serene",
     "chapter": "pos",
-    "character": "mio",
+    "character": "todos",
     "kind": "classe",
     "text": "Depois de zerar: ir ao Hall of the Serene (Cloudkeep) → Lifesage e a heroína Nia; Mio herda a classe",
-    "reason": "Lifesage rank 15 dá Abundant Oceans à Mio; Nia é a heroína do time final",
+    "reason": "libera a Nia, heroína do time final, que traz Abundant Oceans (menos dano recebido) para todos",
     "source": "https://xenoblade.fandom.com/wiki/Lifesage",
     "status": "confirmado"
   },
@@ -1030,28 +1040,18 @@
     "character": "mio",
     "kind": "rank",
     "text": "Mio: Lifesage rank 10",
-    "reason": "rank 10 necessário para a ascensão de Lifesage",
+    "reason": "rank 10 necessário para a missão de ascensão da Nia",
     "source": "https://xenoblade.fandom.com/wiki/Lifesage",
     "status": "confirmado"
   },
   {
     "id": "missao-grasping-my-future",
     "chapter": "pos",
-    "character": "mio",
+    "character": "todos",
     "kind": "missao-ascensao",
     "text": "Missão de ascensão \"Grasping My Future\" (Nia, Cloudkeep, Nv. 70; requer \"Nia's Memories\")",
-    "reason": "libera Lifesage acima do rank 10 para a Mio",
+    "reason": "leva a Nia ao rank 20 e deixa a Abundant Oceans dela no máximo",
     "source": "https://xenoblade.fandom.com/wiki/Hero_Quest",
-    "status": "confirmado"
-  },
-  {
-    "id": "mio-lifesage-r15",
-    "chapter": "pos",
-    "character": "mio",
-    "kind": "rank",
-    "text": "Mio: Lifesage rank 15",
-    "reason": "Master Skill Abundant Oceans da Mio (vale para o time todo)",
-    "source": "https://xenoblade.fandom.com/wiki/Lifesage",
     "status": "confirmado"
   },
   {
@@ -1336,14 +1336,21 @@
   {
     "id": "acessorio-devotional-necklace",
     "chapter": "pos",
-    "character": [
-      "eunie",
-      "lanz"
-    ],
+    "character": "lanz",
     "kind": "acessorio",
-    "text": "Devotional Necklace: comum na Colony 11 Commissary e na Reef Caravan; lendário na Prize X-change Red (precisa de 3, contando o da Nia)",
-    "reason": "usado por Lanz, Eunie e pela heroína Nia",
+    "text": "Devotional Necklace: comum na Colony 11 Commissary e na Reef Caravan; lendário na Prize X-change Red",
+    "reason": "usado por Lanz",
     "source": "https://xenoblade.fandom.com/wiki/Devotional_Necklace",
+    "status": "confirmado"
+  },
+  {
+    "id": "acessorio-fraternal-badge",
+    "chapter": "pos",
+    "character": "eunie",
+    "kind": "acessorio",
+    "text": "Fraternal Badge: lendário derrotando Puzzled Raquinu (precisa de 2, contando o da Nia)",
+    "reason": "usado por Eunie e pela heroína Nia",
+    "source": "https://xenoblade.fandom.com/wiki/Fraternal_Badge",
     "status": "confirmado"
   },
   {
