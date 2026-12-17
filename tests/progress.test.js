@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   CHARACTERS, CHAPTERS, loadDone, saveDone, computeProgress, nextStep,
   groupByChapter, filterSteps, pieceDone, exportProgress, importProgress, stepCharacters, pieceProgress,
+  loadHideDone, saveHideDone,
 } from '../src/progress.js';
 
 const steps = [
@@ -21,6 +22,17 @@ function memoryStorage(initial = {}) {
 test('constantes', () => {
   assert.deepEqual(CHARACTERS, ['noah', 'mio', 'eunie', 'taion', 'lanz', 'sena']);
   assert.deepEqual(CHAPTERS, [1, 2, 3, 4, 5, 6, 7, 'pos']);
+});
+
+test('"Esconder feitos" continua como foi deixado, sem mexer nos passos feitos', () => {
+  const storage = memoryStorage();
+  assert.equal(loadHideDone(storage), false);
+  saveDone(storage, new Set(['a']));
+  saveHideDone(storage, true);
+  assert.equal(loadHideDone(storage), true);
+  assert.deepEqual(loadDone(storage), new Set(['a']));
+  saveHideDone(storage, false);
+  assert.equal(loadHideDone(storage), false);
 });
 
 test('computeProgress ignora ids que sumiram; passo compartilhado conta para cada um que precisa', () => {

@@ -1,6 +1,7 @@
 import {
   CHARACTERS, loadDone, saveDone, computeProgress, nextStep, groupByChapter,
   filterSteps, pieceDone, pieceProgress, stepCharacters, exportProgress, importProgress,
+  loadHideDone, saveHideDone,
 } from './progress.js';
 import { describeStep } from './describe.js';
 
@@ -225,7 +226,11 @@ function setupIO() {
       showMessage(`${err.message}. Escolha um arquivo exportado por esta página; seu progresso atual não mudou.`);
     }
   });
-  $('hide-done').addEventListener('change', (e) => { state.hideDone = e.target.checked; render(); });
+  $('hide-done').addEventListener('change', (e) => {
+    state.hideDone = e.target.checked;
+    saveHideDone(localStorage, state.hideDone);
+    render();
+  });
 }
 
 async function main() {
@@ -233,6 +238,8 @@ async function main() {
   state.steps = steps;
   state.team = team;
   state.done = loadDone(localStorage);
+  state.hideDone = loadHideDone(localStorage);
+  $('hide-done').checked = state.hideDone;
   setupIO();
   render();
 }

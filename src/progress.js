@@ -3,6 +3,7 @@
 export const CHARACTERS = ['noah', 'mio', 'eunie', 'taion', 'lanz', 'sena'];
 export const CHAPTERS = [1, 2, 3, 4, 5, 6, 7, 'pos'];
 export const STORAGE_KEY = 'xc3-progresso:v1';
+export const HIDE_DONE_KEY = 'xc3-progresso:hide-done';
 
 const INVALID = 'Arquivo de progresso inválido';
 
@@ -17,6 +18,15 @@ export function loadDone(storage) {
 
 export function saveDone(storage, done) {
   storage.setItem(STORAGE_KEY, JSON.stringify([...done]));
+}
+
+// Opção "Esconder feitos": fica numa chave própria, separada do progresso.
+export function loadHideDone(storage) {
+  return storage.getItem(HIDE_DONE_KEY) === '1';
+}
+
+export function saveHideDone(storage, hideDone) {
+  storage.setItem(HIDE_DONE_KEY, hideDone ? '1' : '0');
 }
 
 // Quem precisa do passo: um personagem, uma lista deles ou "todos" (os seis).
