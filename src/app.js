@@ -6,7 +6,7 @@ import {
 import { describeStep } from './describe.js';
 import { pieceIcon } from './icons.js';
 
-const NAMES = { noah: 'Noah', mio: 'Mio', eunie: 'Eunie', taion: 'Taion', lanz: 'Lanz', sena: 'Sena', todos: 'Time' };
+const NAMES = { noah: 'Noah', mio: 'Mio', eunie: 'Eunie', taion: 'Taion', lanz: 'Lanz', sena: 'Sena', nia: 'Nia', todos: 'Time' };
 const chapterName = (c) => (c === 'pos' ? 'Depois de zerar' : `Capítulo ${c}`);
 const $ = (id) => document.getElementById(id);
 
@@ -77,7 +77,7 @@ function renderClocks(progress) {
   }));
 }
 
-const ofWhom = (c) => `${['mio', 'eunie', 'sena'].includes(c) ? 'da' : 'do'} ${NAMES[c]}`;
+const ofWhom = (c) => `${['mio', 'eunie', 'sena', 'nia'].includes(c) ? 'da' : 'do'} ${NAMES[c]}`;
 function scopeName() {
   if (state.piece) return `de ${state.piece.name}`;
   if (state.character) return ofWhom(state.character);
@@ -157,9 +157,9 @@ function renderPiece(m, p) {
   const { done, total } = pieceProgress(p, state.done);
   const selected = state.piece?.name === p.name && state.piece?.character === m.character;
   const content = [
-    el('span', { class: 'mark', 'aria-hidden': 'true' }, ok ? '✓' : '○'),
+    el('span', { class: 'mark', 'aria-hidden': 'true' }, p.fixed ? '•' : ok ? '✓' : '○'),
     el('span', { class: 'pname' }, p.name),
-    el('span', { class: 'pcount' }, total ? `${done} de ${total}` : 'sem passo'),
+    el('span', { class: 'pcount' }, p.fixed ? 'fixa' : total ? `${done} de ${total}` : 'sem passo'),
   ];
   return el('li', { class: ok ? 'ok' : '' }, total
     ? el('button', {
@@ -194,7 +194,11 @@ function renderTeam() {
       groupPieces(m.pieces).map((g) => renderPieceGroup(m, g))));
   const sections = [
     ...members,
-    el('section', { class: 'hero' }, el('strong', {}, `Herói: ${t.hero.name} (${t.hero.class})`), el('div', {}, t.hero.reason)),
+    el('section', { class: 'member', style: '--c: var(--c-nia)' },
+      el('h3', {}, el('span', { class: 'dot-mark', 'aria-hidden': 'true' }), `${t.hero.name}, ${t.hero.class}`),
+      el('div', { class: 'build' }, 'Herói do time'),
+      el('div', { class: 'role' }, t.hero.reason),
+      groupPieces(t.hero.pieces).map((g) => renderPieceGroup(t.hero, g))),
   ];
   if (!state.character) sections.push(el('section', { class: 'notes' }, 'Decisões tomadas na montagem', el('ul', {}, t.notes.map((n) => el('li', {}, n)))));
   $('team').replaceChildren(...sections);

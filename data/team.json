@@ -70,6 +70,13 @@
           ]
         },
         {
+          "type": "master-skill",
+          "name": "Cypher Edge (Swordfighter R5)",
+          "stepIds": [
+            "noah-swordfighter-r5"
+          ]
+        },
+        {
           "type": "gema",
           "name": "Empowered Combo",
           "stepIds": [
@@ -102,6 +109,14 @@
           "name": "Shackle Ring",
           "stepIds": [
             "acessorio-shackle-ring"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Dano por buff ativo (fabricado pela Masha)",
+          "stepIds": [
+            "missao-lapidarist-extraordinaire",
+            "acessorio-fabricado-dano-por-buff"
           ]
         }
       ]
@@ -172,6 +187,13 @@
           ]
         },
         {
+          "type": "master-skill",
+          "name": "Systematic Defense",
+          "stepIds": [
+            "lanz-soul-systematic-defense"
+          ]
+        },
+        {
           "type": "gema",
           "name": "Swelling Blessing",
           "stepIds": [
@@ -204,6 +226,13 @@
           "name": "Shield Belt",
           "stepIds": [
             "acessorio-shield-belt"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Devotional Necklace",
+          "stepIds": [
+            "acessorio-devotional-necklace"
           ]
         }
       ]
@@ -283,6 +312,16 @@
           ]
         },
         {
+          "type": "master-skill",
+          "name": "Essence of Ether (Royal Summoner R15)",
+          "stepIds": [
+            "royal-summoner-keves-castle",
+            "eunie-royal-summoner-liberar",
+            "missao-from-atop-her-throne",
+            "eunie-royal-summoner-r15"
+          ]
+        },
+        {
           "type": "gema",
           "name": "Swelling Blessing",
           "stepIds": [
@@ -315,6 +354,13 @@
           "name": "Shield Belt",
           "stepIds": [
             "acessorio-shield-belt"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Devotional Necklace",
+          "stepIds": [
+            "acessorio-devotional-necklace"
           ]
         }
       ]
@@ -510,6 +556,15 @@
           ]
         },
         {
+          "type": "master-skill",
+          "name": "Protector's Pride (Guardian Commander R5)",
+          "stepIds": [
+            "missao-where-the-heart-is",
+            "taion-guardian-commander-liberar",
+            "taion-guardian-commander-r5"
+          ]
+        },
+        {
           "type": "gema",
           "name": "Refined Blessing",
           "stepIds": [
@@ -542,6 +597,13 @@
           "name": "Thermo Headgear",
           "stepIds": [
             "acessorio-thermo-headgear"
+          ]
+        },
+        {
+          "type": "acessorio",
+          "name": "Shield Belt",
+          "stepIds": [
+            "acessorio-shield-belt"
           ]
         }
       ]
@@ -646,6 +708,13 @@
           ]
         },
         {
+          "type": "gema",
+          "name": "Steady Striker",
+          "stepIds": [
+            "gema-steady-striker"
+          ]
+        },
+        {
           "type": "acessorio",
           "name": "Break Brooch",
           "stepIds": [
@@ -672,8 +741,58 @@
   "hero": {
     "name": "Nia",
     "class": "Lifesage",
-    "reason": "O guia recomenda um herói de suporte para cobrir o que falta no time. Sem um curandeiro dedicado (a Lapidarist cura, mas também é Flagger), a Nia traz a cura mais forte do jogo. Entra depois de zerar, no Hall of the Serene; até lá, use qualquer herói de suporte.",
-    "status": "confirmado"
+    "reason": "Cura mais forte do jogo, para cobrir a falta de um curandeiro dedicado. Em herói só dá para trocar os acessórios, e só depois de zerar; artes, habilidades e gemas são fixas. Antes disso, use qualquer herói de suporte.",
+    "status": "confirmado",
+    "character": "nia",
+    "pieces": [
+      {
+        "type": "classe",
+        "name": "Lifesage rank 20",
+        "stepIds": [
+          "lifesage-hall-of-the-serene",
+          "missao-grasping-my-future"
+        ]
+      },
+      {
+        "type": "gema",
+        "name": "Doublestrike",
+        "stepIds": [],
+        "fixed": true
+      },
+      {
+        "type": "gema",
+        "name": "Steelcleaver",
+        "stepIds": [],
+        "fixed": true
+      },
+      {
+        "type": "gema",
+        "name": "Lifebearer",
+        "stepIds": [],
+        "fixed": true
+      },
+      {
+        "type": "acessorio",
+        "name": "Shield Belt",
+        "stepIds": [
+          "acessorio-shield-belt"
+        ]
+      },
+      {
+        "type": "acessorio",
+        "name": "Devotional Necklace",
+        "stepIds": [
+          "acessorio-devotional-necklace"
+        ]
+      },
+      {
+        "type": "acessorio",
+        "name": "Immaculate Necklace",
+        "stepIds": [
+          "acessorio-immaculate-necklace"
+        ]
+      }
+    ]
   },
   "notes": [
     "Considera todas as DLCs (pedido do Cayo em 13/12/2026).",
@@ -685,6 +804,8 @@
     "Capable Hands: o guia diz que um usuário de Glittering Melody precisa dela; ficou com a Sena, que libera Flash Fencer mais barato (2.475 CP).",
     "Observação: o Noah é quem mais demora para liberar o Seraph (6.915 CP). Mantido porque o guia diz que o Noah é o atacante mais equilibrado; a aptidão só muda a velocidade, não a força.",
     "Gemas: cada gema é fabricada uma vez e todos podem usar.",
+    "Espaços que o guia deixa livres (Flex), preenchidos com opções da lista dele, pelo caminho mais barato: Cypher Edge no Noah (já vem com a classe inicial), Essence of Ether na Eunie (ela libera Royal Summoner com menos CP que Mio, Taion e Sena; mais dano para o time todo), Protector's Pride no Taion, Systematic Defense no Lanz e Steady Striker na Mio.",
+    "Nia: o guia usa Solis Rings e Shield Belt na Lifesage; como só existe um Solis Rings e ele está com a Eunie, a Nia leva Devotional Necklace e Immaculate Necklace, as opções do guia para quem revive e cura.",
     "Cada passo mostra quem precisa dele (ex.: \"Noah e Sena\") e só aparece no filtro dessas pessoas; \"Time\" é o que serve aos seis."
   ]
 }

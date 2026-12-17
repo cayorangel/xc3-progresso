@@ -1,6 +1,7 @@
 import { CHARACTERS, CHAPTERS, stepCharacters } from './progress.js';
 
 const KINDS = ['classe', 'rank', 'missao-heroi', 'missao-ascensao', 'master-skill', 'master-art', 'gema', 'acessorio', 'outro'];
+const SLOTS = ['master-skill', 'gema', 'acessorio']; // 3 espaços de cada por personagem
 const STATUSES = ['confirmado', 'a-conferir'];
 
 // Devolve a lista de erros dos dados; vazia quando está tudo certo.
@@ -26,6 +27,7 @@ export function validateData(steps, team) {
   for (const m of members) {
     if (classes.has(m.class)) errors.push(`${m.character}: classe repetida (${m.class})`);
     classes.add(m.class);
+    for (const type of SLOTS) checkSlots(errors, m.character, m.pieces, type);
     for (const p of m.pieces ?? []) {
       for (const id of p.stepIds ?? []) {
         if (!ids.has(id)) errors.push(`${m.character} / ${p.name}: passo inexistente (${id})`);
@@ -34,6 +36,11 @@ export function validateData(steps, team) {
         }
       }
     }
+  }
+  // Herói: só os acessórios são escolhidos; as gemas e as habilidades são fixas.
+  checkSlots(errors, 'herói', team.hero?.pieces, 'acessorio');
+  for (const p of team.hero?.pieces ?? []) for (const id of p.stepIds ?? []) {
+    if (!ids.has(id)) errors.push(`herói / ${p.name}: passo inexistente (${id})`);
   }
   // Passo com lista de nomes: cada nome da lista precisa usá-lo em alguma peça.
   const usedBy = new Map();
@@ -48,6 +55,11 @@ export function validateData(steps, team) {
     }
   }
   return errors;
+}
+
+function checkSlots(errors, who, pieces = [], type) {
+  const n = pieces.filter((p) => p.type === type).length;
+  if (n !== 3) errors.push(`${who}: ${n} de 3 (${type})`);
 }
 
 function validCharacter(c) {

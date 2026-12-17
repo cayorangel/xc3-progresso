@@ -11,13 +11,14 @@ function okStep(over = {}) {
     source: 'https://example.com', status: 'confirmado', ...over,
   };
 }
+const slots = () => ['master-skill', 'gema', 'acessorio'].flatMap((type) => [1, 2, 3].map((n) => ({ type, name: `${type} ${n}`, stepIds: [] })));
 function okTeam(over = {}) {
   return {
     members: CHARACTERS.map((c, i) => ({
       character: c, class: CLASSES[i], build: 'b', role: 'r', rating: 'x',
-      pieces: [{ type: 'classe', name: CLASSES[i], stepIds: c === 'noah' ? ['cap1-noah-x'] : [] }],
+      pieces: [{ type: 'classe', name: CLASSES[i], stepIds: c === 'noah' ? ['cap1-noah-x'] : [] }, ...slots()],
     })),
-    hero: { name: 'h', class: 'Troubadour', reason: 'r', status: 'confirmado' },
+    hero: { name: 'h', class: 'Troubadour', reason: 'r', status: 'confirmado', pieces: slots().filter((p) => p.type === 'acessorio') },
     notes: [],
     ...over,
   };
@@ -53,6 +54,22 @@ test('status inválido', () => assert.ok(has(validateData([okStep({ status: 'tal
 test('peça aponta passo inexistente', () => {
   const team = okTeam();
   team.members[0].pieces[0].stepIds = ['nao-existe'];
+  assert.ok(has(validateData([okStep()], team), 'passo inexistente'));
+});
+test('cada personagem usa 3 master skills, 3 gemas e 3 acessórios; o herói, 3 acessórios', () => {
+  for (const type of ['master-skill', 'gema', 'acessorio']) {
+    const team = okTeam();
+    const pieces = team.members[0].pieces;
+    pieces.splice(pieces.findIndex((p) => p.type === type), 1);
+    assert.ok(has(validateData([okStep()], team), `noah: 2 de 3 (${type})`));
+  }
+  const team = okTeam();
+  team.hero.pieces.pop();
+  assert.ok(has(validateData([okStep()], team), 'herói: 2 de 3 (acessorio)'));
+});
+test('peça do herói aponta passo inexistente', () => {
+  const team = okTeam();
+  team.hero.pieces[0].stepIds = ['nao-existe'];
   assert.ok(has(validateData([okStep()], team), 'passo inexistente'));
 });
 test('time incompleto', () => {

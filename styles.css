@@ -14,6 +14,7 @@
   --c-taion: #6fd5bd;
   --c-lanz: #ef7a72;
   --c-sena: #c3a5f5;
+  --c-nia: var(--agnus);  /* herói: mesma cor do "Time" */
   --serif: 'Alegreya', Georgia, serif;
   --sans: 'Alegreya Sans', system-ui, sans-serif;
 }
@@ -185,8 +186,7 @@ button.piece[aria-pressed="true"] { border-color: var(--agnus); }
 .pieces li.ok { color: var(--muted); }
 .pieces li .mark { color: var(--flame); }
 .pieces li.ok .mark { color: var(--agnus); }
-.hero, .notes { border-top: 1px solid var(--line); padding: 14px 0; font-size: 15px; color: var(--muted); }
-.hero strong { color: var(--text); }
+.notes { border-top: 1px solid var(--line); padding: 14px 0; font-size: 15px; color: var(--muted); }
 .notes ul { padding-left: 18px; margin: 6px 0 0; }
 
 .credits { max-width: 1400px; margin: 0 auto; padding: 24px 32px 40px; color: var(--muted); font-size: 14px; }

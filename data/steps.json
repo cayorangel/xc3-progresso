@@ -44,11 +44,12 @@
     "chapter": 3,
     "character": [
       "mio",
+      "taion",
       "sena"
     ],
     "kind": "missao-heroi",
     "text": "Missão de herói \"Where The Heart Is\" (Zeon, Colony 4, Nv. 22; requer \"Colony 9 Lately\") → Guardian Commander",
-    "reason": "Guardian Commander dá Shield Bash (R10) à Sena",
+    "reason": "Guardian Commander dá Shield Bash (R10) à Mio e à Sena e Protector's Pride (R5) ao Taion",
     "source": "https://xenoblade.fandom.com/wiki/Hero_Quest",
     "status": "confirmado"
   },
@@ -100,6 +101,16 @@
     "text": "Noah: Flash Fencer rank 10",
     "reason": "Master Art Cross Impact do Noah (e metade do requisito do Seraph rank 20)",
     "source": "https://xenoblade.fandom.com/wiki/Flash_Fencer",
+    "status": "confirmado"
+  },
+  {
+    "id": "noah-swordfighter-r5",
+    "chapter": 3,
+    "character": "noah",
+    "kind": "rank",
+    "text": "Noah: Swordfighter já começa no rank 5 — só equipar Cypher Edge no menu (o 3º espaço de Master Skill abre no nível 50)",
+    "reason": "Master Skill Cypher Edge do Noah (taxa de crítico)",
+    "source": "https://xenoblade.fandom.com/wiki/Swordfighter",
     "status": "confirmado"
   },
   {
@@ -293,6 +304,26 @@
     "status": "confirmado"
   },
   {
+    "id": "taion-guardian-commander-liberar",
+    "chapter": 3,
+    "character": "taion",
+    "kind": "classe",
+    "text": "Taion: liberar Guardian Commander (5.950 CP — lute com o herói da classe no time ou com alguém usando Guardian Commander)",
+    "reason": "Guardian Commander dá Protector's Pride (R5) ao Taion",
+    "source": "https://xenoblade.fandom.com/wiki/Guardian_Commander",
+    "status": "confirmado"
+  },
+  {
+    "id": "taion-guardian-commander-r5",
+    "chapter": 3,
+    "character": "taion",
+    "kind": "rank",
+    "text": "Taion: Guardian Commander rank 5",
+    "reason": "Master Skill Protector's Pride do Taion",
+    "source": "https://xenoblade.fandom.com/wiki/Guardian_Commander",
+    "status": "confirmado"
+  },
+  {
     "id": "missao-unwavering-resolve",
     "chapter": 4,
     "character": [
@@ -462,10 +493,13 @@
   {
     "id": "missao-lapidarist-extraordinaire",
     "chapter": 5,
-    "character": "eunie",
+    "character": [
+      "noah",
+      "eunie"
+    ],
     "kind": "missao-heroi",
     "text": "Missão de herói (DLC) \"Lapidarist Extraordinaire\" (Masha, Serene Square na City, Nv. 43) → Lapidarist; Mio herda a classe",
-    "reason": "Lapidarist é a classe final da Eunie e, no rank 15, dá Beaming Edge ao time todo",
+    "reason": "Lapidarist é a classe final da Eunie e, no rank 15, dá Beaming Edge ao time todo; também libera a Masha para fabricar o acessório do Noah",
     "source": "https://xenoblade.fandom.com/wiki/Hero_Quest",
     "status": "confirmado"
   },
@@ -556,6 +590,16 @@
     "kind": "master-skill",
     "text": "Lanz: absorver Large-Scale Shock derrotando o monstro único Godlike Krastor com o Soulhacker no time (para evoluir: causar 1.000.000 de dano com ela equipada)",
     "reason": "Habilidade Large-Scale Shock do Lanz (Buffer)",
+    "source": "https://xenoblade.fandom.com/wiki/Soulhacker",
+    "status": "confirmado"
+  },
+  {
+    "id": "lanz-soul-systematic-defense",
+    "chapter": 5,
+    "character": "lanz",
+    "kind": "master-skill",
+    "text": "Lanz: absorver Systematic Defense derrotando o monstro único Sensitive Catullus (Nv. 26, Alfeto Valley) com o Soulhacker no time (para evoluir: bloquear 100 ataques com ela equipada)",
+    "reason": "Habilidade Systematic Defense do Lanz (Buffer)",
     "source": "https://xenoblade.fandom.com/wiki/Soulhacker",
     "status": "confirmado"
   },
@@ -1013,10 +1057,13 @@
   {
     "id": "royal-summoner-keves-castle",
     "chapter": "pos",
-    "character": "noah",
+    "character": [
+      "noah",
+      "eunie"
+    ],
     "kind": "classe",
     "text": "Depois de zerar: ir ao Main Castle Gate (Keves Castle) → Royal Summoner (Melia); Noah herda a classe",
-    "reason": "Royal Summoner dá Summon Element (R1) e Element Genesis (R20) ao Noah",
+    "reason": "Royal Summoner dá Summon Element (R1) e Element Genesis (R20) ao Noah e Essence of Ether (R15) à Eunie",
     "source": "https://xenoblade.fandom.com/wiki/Royal_Summoner",
     "status": "confirmado"
   },
@@ -1033,10 +1080,13 @@
   {
     "id": "missao-from-atop-her-throne",
     "chapter": "pos",
-    "character": "noah",
+    "character": [
+      "noah",
+      "eunie"
+    ],
     "kind": "missao-ascensao",
     "text": "Missão de ascensão \"From Atop Her Throne\" (Aizel, Throne Room, Nv. 80; requer todas as colônias libertadas)",
-    "reason": "libera Royal Summoner até o rank 20 → Element Genesis",
+    "reason": "libera Royal Summoner até o rank 20 → Element Genesis; a Eunie também precisa dela para passar do rank 10",
     "source": "https://xenoblade.fandom.com/wiki/Hero_Quest",
     "status": "confirmado"
   },
@@ -1047,6 +1097,26 @@
     "kind": "rank",
     "text": "Noah: Royal Summoner rank 20",
     "reason": "Talent Art Element Genesis do Noah — a peça central do time",
+    "source": "https://xenoblade.fandom.com/wiki/Royal_Summoner",
+    "status": "confirmado"
+  },
+  {
+    "id": "eunie-royal-summoner-liberar",
+    "chapter": "pos",
+    "character": "eunie",
+    "kind": "classe",
+    "text": "Eunie: liberar Royal Summoner (4.250 CP — lute com o herói da classe no time ou com alguém usando Royal Summoner)",
+    "reason": "Royal Summoner dá Essence of Ether (R15) à Eunie",
+    "source": "https://xenoblade.fandom.com/wiki/Royal_Summoner",
+    "status": "confirmado"
+  },
+  {
+    "id": "eunie-royal-summoner-r15",
+    "chapter": "pos",
+    "character": "eunie",
+    "kind": "rank",
+    "text": "Eunie: Royal Summoner rank 15",
+    "reason": "Master Skill Essence of Ether da Eunie (mais dano para o time todo)",
     "source": "https://xenoblade.fandom.com/wiki/Royal_Summoner",
     "status": "confirmado"
   },
@@ -1150,6 +1220,16 @@
     "status": "confirmado"
   },
   {
+    "id": "gema-steady-striker",
+    "chapter": "pos",
+    "character": "mio",
+    "kind": "gema",
+    "text": "Gema Steady Striker: fabricar no ponto de descanso e subir ao nível máximo",
+    "reason": "usada por Mio",
+    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
+    "status": "confirmado"
+  },
+  {
     "id": "acessorio-saturni-rings",
     "chapter": "pos",
     "character": "noah",
@@ -1184,11 +1264,12 @@
     "chapter": "pos",
     "character": [
       "eunie",
+      "taion",
       "lanz"
     ],
     "kind": "acessorio",
-    "text": "Shield Belt: comum na O'Virbus Commissary e Handypon; lendário de Hardshelled Admory ou Prize X-change Blue (precisa de 2)",
-    "reason": "usado por Lanz e Eunie",
+    "text": "Shield Belt: comum na O'Virbus Commissary e Handypon; lendário de Hardshelled Admory ou Prize X-change Blue (precisa de 4, contando o da Nia)",
+    "reason": "usado por Lanz, Eunie, Taion e pela heroína Nia",
     "source": "https://xenoblade.fandom.com/wiki/Shield_Belt",
     "status": "confirmado"
   },
@@ -1250,6 +1331,39 @@
     "text": "Gust Bracelet: baú em Thurbin Island; lendário de Profound Hodzuki",
     "reason": "usado por Lanz",
     "source": "https://xenoblade.fandom.com/wiki/Gust_Bracelet",
+    "status": "confirmado"
+  },
+  {
+    "id": "acessorio-devotional-necklace",
+    "chapter": "pos",
+    "character": [
+      "eunie",
+      "lanz"
+    ],
+    "kind": "acessorio",
+    "text": "Devotional Necklace: comum na Colony 11 Commissary e na Reef Caravan; lendário na Prize X-change Red (precisa de 3, contando o da Nia)",
+    "reason": "usado por Lanz, Eunie e pela heroína Nia",
+    "source": "https://xenoblade.fandom.com/wiki/Devotional_Necklace",
+    "status": "confirmado"
+  },
+  {
+    "id": "acessorio-immaculate-necklace",
+    "chapter": "pos",
+    "character": "todos",
+    "kind": "acessorio",
+    "text": "Immaculate Necklace: comum na Peak Caravan e na Castle Commissary; lendário do Taskmaster Imperion",
+    "reason": "usado pela heroína Nia, que cura o time todo",
+    "source": "https://xenoblade.fandom.com/wiki/Immaculate_Necklace",
+    "status": "confirmado"
+  },
+  {
+    "id": "acessorio-fabricado-dano-por-buff",
+    "chapter": "pos",
+    "character": "noah",
+    "kind": "acessorio",
+    "text": "Acessório da Masha: fabricar num ponto de descanso até sair o efeito de dano por buff ativo, de preferência com taxa de crítico; o efeito é sorteado e cada tentativa gasta Enigmatter (Prize X-change Red ou Blue); enquanto não sair, use Thermo Headgear",
+    "reason": "usado por Noah; com Lanz e Eunie espalhando buffs, é o que mais rende no atacante",
+    "source": "https://xenoblade.fandom.com/wiki/Enigmatter",
     "status": "confirmado"
   }
 ]
