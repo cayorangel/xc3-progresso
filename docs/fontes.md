@@ -25,6 +25,10 @@ O Cayo tem todas as DLCs. Com isso entraram Lapidarist (Eunie: Flagger com cura 
 - Herói: o guia (Party Building) diz que não usa Master Arts, Master Skills nem gemas escolhidas. A wiki diz que os acessórios dele só mudam depois de zerar (Accessory_(XC3)) e lista as gemas fixas da Nia (página Nia).
 - Acessório do Noah: o guia recomenda "Damage Up Per Buff" ao atacante de um time com Flagger (seção Lapidarist). É fabricado pela Masha.
 
+## Receitas das gemas (17/12/2026)
+- Receita do nível X e troca por 99 Nopon Coins de ouro: página de cada gema na wiki. As nove receitas batem com as do RPGSite, menos um nome na Steady Striker: Medooz Aluahjsl (wiki) e Medooz Tentacle (RPGSite).
+- Onde cada inimigo aparece: RPGSite (guia de gemas de Adam Vitale). Agnian Dog Tag e Ether Cylinder: wiki.
+
 ## Onde os passos foram encaixados (escolha minha)
 - O capítulo de cada passo é o capítulo em que a classe ou a missão fica disponível, segundo a wiki.
 - Gemas e acessórios lendários ficam em "pós-história", porque dependem de inimigos de nível alto ou de baús do fim de jogo. Os comuns podem ser feitos antes.

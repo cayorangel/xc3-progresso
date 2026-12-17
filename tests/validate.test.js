@@ -72,6 +72,14 @@ test('peça do herói aponta passo inexistente', () => {
   team.hero.pieces[0].stepIds = ['nao-existe'];
   assert.ok(has(validateData([okStep()], team), 'passo inexistente'));
 });
+test('gema precisa da receita: cada material com nome, quantidade e onde conseguir', () => {
+  const gem = (materials) => [okStep({ kind: 'gema', ...(materials && { materials }) })];
+  const ok = { name: 'Volffskin', qty: 30, where: 'Upper Aetia' };
+  assert.deepEqual(validateData(gem([ok]), okTeam()), []);
+  assert.ok(has(validateData(gem(), okTeam()), 'gema sem receita'));
+  assert.ok(has(validateData(gem([{ ...ok, where: '' }]), okTeam()), 'material incompleto (Volffskin)'));
+  assert.ok(has(validateData(gem([{ ...ok, qty: 0 }]), okTeam()), 'material incompleto (Volffskin)'));
+});
 test('time incompleto', () => {
   const team = okTeam();
   team.members.pop();

@@ -17,6 +17,12 @@ export function validateData(steps, team) {
     if (!validCharacter(s.character)) errors.push(`${where}: personagem inválido (${s.character})`);
     if (!KINDS.includes(s.kind)) errors.push(`${where}: tipo inválido (${s.kind})`);
     if (typeof s.source !== 'string' || !s.source.startsWith('http')) errors.push(`${where}: sem fonte`);
+    if (s.kind === 'gema') {
+      if (!s.materials?.length) errors.push(`${where}: gema sem receita`);
+      for (const m of s.materials ?? []) {
+        if (!m.name || !(m.qty > 0) || !m.where) errors.push(`${where}: material incompleto (${m.name})`);
+      }
+    }
     if (!STATUSES.includes(s.status)) errors.push(`${where}: status inválido (${s.status})`);
   }
 

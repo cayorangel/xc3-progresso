@@ -99,6 +99,7 @@ function renderNext() {
       el('div', { class: 'title' }, info.title, info.level ? el('span', { class: 'lvl' }, `Nv. ${info.level}`) : null),
       info.requires.length ? el('div', { class: 'requires' }, `Requisito: ${info.requires.join('; ')}`) : null,
       info.details.map((t) => el('div', { class: 'detail' }, t)),
+      materialList(step),
       el('div', { class: 'reason' }, `Para quê: ${step.reason}`)),
     el('button', { type: 'button', onclick: () => toggle(step.id, true) }, 'Marcar como feito')));
 }
@@ -110,6 +111,13 @@ function renderFilters() {
     class: c ? 'dot' : '', style: c ? `--c: var(--c-${c})` : null,
     onclick: () => choose(c),
   }, label)));
+}
+
+// Receita da gema: material, quantidade e onde conseguir.
+function materialList(step) {
+  if (!step.materials) return null;
+  return el('dl', { class: 'materials' }, step.materials.flatMap((m) => [
+    el('dt', {}, `${m.qty} ${m.name}`), el('dd', {}, m.where)]));
 }
 
 function renderSteps() {
@@ -146,7 +154,9 @@ function renderSteps() {
               s.status === 'a-conferir' ? el('span', { class: 'pending' }, 'a conferir') : null),
             info.requires.length ? el('span', { class: 'requires' }, `Requisito: ${info.requires.join('; ')}`) : null,
             info.details.map((t) => el('span', { class: 'detail' }, t)),
-            el('span', { class: 'reason' }, `Para quê: ${s.reason}. `, el('a', { href: s.source, target: '_blank', rel: 'noopener' }, 'Fonte'))),
+            materialList(s),
+            el('span', { class: 'reason' }, `Para quê: ${s.reason}. `, el('a', { href: s.source, target: '_blank', rel: 'noopener' }, 'Fonte'),
+              s.placesSource ? [' e ', el('a', { href: s.placesSource, target: '_blank', rel: 'noopener' }, 'onde conseguir')] : null)),
           info.level ? el('span', { class: 'lvl' }, `Nv. ${info.level}`) : el('span'));
       }));
   }));

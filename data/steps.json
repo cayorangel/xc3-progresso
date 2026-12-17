@@ -1125,20 +1125,96 @@
     "chapter": "pos",
     "character": "noah",
     "kind": "gema",
-    "text": "Gema Empowered Combo: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Empowered Combo: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Noah",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Empowered_Combo",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Mineral Darbus Bone",
+        "qty": 30,
+        "where": "Warriod Darbus, em Daedal Isle"
+      },
+      {
+        "name": "Eluca Silk",
+        "qty": 30,
+        "where": "monstro único Widdershins Radler, em Cadensia"
+      },
+      {
+        "name": "Ropl Rock Fragment",
+        "qty": 30,
+        "where": "caverna perto da Lost Colony, em Cadensia"
+      },
+      {
+        "name": "Kananus Razor Horn",
+        "qty": 30,
+        "where": "Eruno Kananus, no trecho final de Origin (também vai na Steady Striker)"
+      },
+      {
+        "name": "Lightweight Velites Base",
+        "qty": 30,
+        "where": "perto do túmulo do Mobile Vespa, no 1F do Keves Castle"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-analyze-weakness",
     "chapter": "pos",
     "character": "noah",
     "kind": "gema",
-    "text": "Gema Analyze Weakness: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Analyze Weakness: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Noah",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Analyze_Weakness",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Drague Everflame",
+        "qty": 30,
+        "where": "Yolmun Drague, em Lower Maktha Wildwood"
+      },
+      {
+        "name": "Sharp Hox Horn",
+        "qty": 30,
+        "where": "Alderra Hox, no sudoeste da ilha Lavi Sandbar, em Erythia Sea"
+      },
+      {
+        "name": "Arachno Pincer",
+        "qty": 30,
+        "where": "General Arachno, na entrada da Cave of Oblivion, em Lower Maktha Wildwood"
+      },
+      {
+        "name": "Ageshu Needleclaw",
+        "qty": 30,
+        "where": "Etrekt Ageshu, em Lower Maktha Wildwood"
+      },
+      {
+        "name": "Gastrates Gun Turret",
+        "qty": 30,
+        "where": "ilha a sudeste de Lavi Sandbar, em Erythia Sea"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-swelling-blessing",
@@ -1149,10 +1225,48 @@
       "lanz"
     ],
     "kind": "gema",
-    "text": "Gema Swelling Blessing: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Swelling Blessing: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Noah, Lanz e Eunie",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Swelling_Blessing",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Rainbow Darbus Crystal",
+        "qty": 30,
+        "where": "Warriod Darbus, em Daedal Isle (também vai na Doublestrike)"
+      },
+      {
+        "name": "Mild Camill Powder",
+        "qty": 30,
+        "where": "Sodorio Camill, perto de Predator's Paw, em Cadensia"
+      },
+      {
+        "name": "Flier Pollen",
+        "qty": 30,
+        "where": "Morsula Flier, na área da Side Story: Taion, perto da Lost Colony, em Cadensia"
+      },
+      {
+        "name": "Ornate Moglum Coral",
+        "qty": 30,
+        "where": "Moglum, perto de Cascade Crossroads, no sudeste de Cadensia"
+      },
+      {
+        "name": "Glistening Krodlax Scale",
+        "qty": 30,
+        "where": "perto do Vinisog Holm Camp, em Cadensia"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-refined-blessing",
@@ -1163,20 +1277,96 @@
       "sena"
     ],
     "kind": "gema",
-    "text": "Gema Refined Blessing: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Refined Blessing: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Eunie, Sena e Taion",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Refined_Blessing",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Fine Ageshu Wing",
+        "qty": 30,
+        "where": "Etrekt Ageshu, em Lower Maktha Wildwood"
+      },
+      {
+        "name": "Volffskin",
+        "qty": 30,
+        "where": "Jarack Volff, em Upper Aetia"
+      },
+      {
+        "name": "Thick Moramora Fin",
+        "qty": 30,
+        "where": "Morbile Moramora, em Elgares Depths"
+      },
+      {
+        "name": "Vokooku Backbone",
+        "qty": 30,
+        "where": "Vokooku, ao norte da Amplifier Control Room, em Origin"
+      },
+      {
+        "name": "Agnian Dog Tag",
+        "qty": 30,
+        "where": "soldados de Agnus (junta naturalmente durante o jogo)"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-soothing-breath",
     "chapter": "pos",
     "character": "lanz",
     "kind": "gema",
-    "text": "Gema Soothing Breath: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Soothing Breath: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Lanz",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Soothing_Breath",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Gastrates Ether Furnace",
+        "qty": 30,
+        "where": "ilha a sudeste de Lavi Sandbar, em Erythia Sea"
+      },
+      {
+        "name": "Marbled Quarmu Meat",
+        "qty": 30,
+        "where": "Lubon Quarmu e Mammon Quarmu, na área rochosa do sul de Erythia Sea"
+      },
+      {
+        "name": "Sweet Pagul Body",
+        "qty": 30,
+        "where": "monstro único Littlefort Morley, no sul de Erythia Sea"
+      },
+      {
+        "name": "Obsidian Kananus Mane",
+        "qty": 30,
+        "where": "Eruno Kananus, no trecho final de Origin"
+      },
+      {
+        "name": "Rich Quarmu Sea Milk",
+        "qty": 30,
+        "where": "Lubon Quarmu e Mammon Quarmu, na área rochosa do sul de Erythia Sea"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-lifesaving-expertise",
@@ -1186,10 +1376,48 @@
       "lanz"
     ],
     "kind": "gema",
-    "text": "Gema Lifesaving Expertise: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Lifesaving Expertise: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Lanz e Eunie",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Lifesaving_Expertise",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Blessed Pippito Light",
+        "qty": 30,
+        "where": "Felusi Pippito, em Elgares Depths, perto da escalada a oeste"
+      },
+      {
+        "name": "Wisp Nectar",
+        "qty": 30,
+        "where": "monstro único Crafty Anksey, no nordeste da Elaice Highway, em Fornis"
+      },
+      {
+        "name": "Krammit Viscera",
+        "qty": 30,
+        "where": "monstro único Hardshelled Admory, perto de Fourth Pillar Remnant, em Cadensia"
+      },
+      {
+        "name": "Prized Merigna Salt",
+        "qty": 30,
+        "where": "monstro único Whirlpool Triumvirate, no sudeste de Erythia Sea"
+      },
+      {
+        "name": "Steel Urchon Scale",
+        "qty": 30,
+        "where": "monstro único Barbed Merrod e arredores, em Cadensia"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-doublestrike",
@@ -1200,10 +1428,48 @@
       "sena"
     ],
     "kind": "gema",
-    "text": "Gema Doublestrike: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Doublestrike: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Sena, Taion e Mio",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Doublestrike",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Vollgull Stormwind Wing",
+        "qty": 30,
+        "where": "Rafale Vollgull, a oeste do Mulus Depot, em Cadensia"
+      },
+      {
+        "name": "Taos Wingtip",
+        "qty": 30,
+        "where": "Zenze Taos, em The Cavity, ou Shelp Taos, em Daedal Isle"
+      },
+      {
+        "name": "Ekidno Jawbone",
+        "qty": 30,
+        "where": "monstro único Blazing Karlos (o mesmo da Break Brooch), a sudoeste de Syra Hovering Reefs"
+      },
+      {
+        "name": "Rainbow Darbus Crystal",
+        "qty": 30,
+        "where": "Warriod Darbus, em Daedal Isle, ou Bigges Darbus, em Ribbi Flats, Fornis (também vai na Swelling Blessing)"
+      },
+      {
+        "name": "Circular Speculatos Blade",
+        "qty": 30,
+        "where": "monstro único The Black Triad, no 3F do Keves Castle"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-accurate-grace",
@@ -1214,20 +1480,96 @@
       "sena"
     ],
     "kind": "gema",
-    "text": "Gema Accurate Grace: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Accurate Grace: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Sena, Taion e Mio",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Accurate_Grace",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Ulula Metal Fist",
+        "qty": 30,
+        "where": "monstro único Bushwhacker Farritt, em Pentelas"
+      },
+      {
+        "name": "Piercing Rhogul Quill",
+        "qty": 30,
+        "where": "Shika Rhogul, em The Cavity"
+      },
+      {
+        "name": "Soft-Shelled Aligo Egg",
+        "qty": 30,
+        "where": "Aknis Aligo, perto de Cascade Crossroads, em Cadensia"
+      },
+      {
+        "name": "Armored Plambus Wing",
+        "qty": 30,
+        "where": "Kassis Plambus, no sudeste de Daedal Isle"
+      },
+      {
+        "name": "Centuris Legs",
+        "qty": 30,
+        "where": "Storage Area, no 1F do Keves Castle"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "gema-steady-striker",
     "chapter": "pos",
     "character": "mio",
     "kind": "gema",
-    "text": "Gema Steady Striker: fabricar no ponto de descanso e subir ao nível máximo",
+    "text": "Gema Steady Striker: fabricar o nível X num ponto de descanso, com os materiais abaixo ou com 99 Nopon Coins de ouro no lugar deles",
     "reason": "usada por Mio",
-    "source": "https://xenoblade.fandom.com/wiki/Gem_(XC3)",
-    "status": "confirmado"
+    "source": "https://xenoblade.fandom.com/wiki/Steady_Striker",
+    "status": "confirmado",
+    "placesSource": "https://www.rpgsite.net/feature/13113-xenoblade-chronicles-3-gems-guide-how-to-perform-gem-crafting-and-where-to-find-materials",
+    "materials": [
+      {
+        "name": "Evil Drague Eye",
+        "qty": 30,
+        "where": "Yolmun Drague, em Lower Maktha Wildwood"
+      },
+      {
+        "name": "Medooz Aluahjsl",
+        "qty": 30,
+        "where": "monstro único Phantasmagorical Rist, em Pentelas (o RPGSite chama este material de Medooz Tentacle)"
+      },
+      {
+        "name": "Kananus Razor Horn",
+        "qty": 30,
+        "where": "Eruno Kananus, no trecho final de Origin (também vai na Empowered Combo)"
+      },
+      {
+        "name": "Vvarga Razor Horn",
+        "qty": 30,
+        "where": "Vvarga, só na área secreta de Fuschian Fields, em Aetia, que abre no fim do jogo"
+      },
+      {
+        "name": "Myoot Beak",
+        "qty": 30,
+        "where": "Eruno Myoot, perto do túmulo do Defiled Ishtar, em Origin"
+      },
+      {
+        "name": "Ultra Pure Gemstone",
+        "qty": 5,
+        "where": "baús do fim do jogo, Supply Drops e monstros únicos de nível alto (vale repetir a luta)"
+      },
+      {
+        "name": "Ether Cylinder",
+        "qty": 3,
+        "where": "Ether Channels (luz verde no chão), Supply Drops ou caravanas Nopon por 10.000 G"
+      }
+    ]
   },
   {
     "id": "acessorio-saturni-rings",
