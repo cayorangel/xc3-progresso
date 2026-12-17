@@ -69,6 +69,17 @@ export function filterSteps(steps, { character, stepIds, hideDone } = {}, done) 
     (!hideDone || !done.has(s.id)));
 }
 
+// Grupos do painel do time, com os mesmos nomes do guia ("Arts" inclui a Talent Art).
+const PIECE_GROUPS = [
+  ['classe', 'Classe'], ['master-art', 'Arts'], ['master-skill', 'Master Skills'], ['gema', 'Gemas'], ['acessorio', 'Acessórios'],
+];
+
+export function groupPieces(pieces) {
+  return PIECE_GROUPS
+    .map(([type, label]) => ({ type, label, pieces: pieces.filter((p) => p.type === type) }))
+    .filter((g) => g.pieces.length > 0);
+}
+
 export function pieceDone(piece, done) {
   return piece.stepIds.length > 0 && piece.stepIds.every((id) => done.has(id));
 }

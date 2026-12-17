@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   CHARACTERS, CHAPTERS, loadDone, saveDone, computeProgress, nextStep,
   groupByChapter, filterSteps, pieceDone, exportProgress, importProgress, stepCharacters, pieceProgress,
-  loadHideDone, saveHideDone,
+  loadHideDone, saveHideDone, groupPieces,
 } from '../src/progress.js';
 
 const steps = [
@@ -33,6 +34,15 @@ test('"Esconder feitos" continua como foi deixado, sem mexer nos passos feitos',
   assert.deepEqual(loadDone(storage), new Set(['a']));
   saveHideDone(storage, false);
   assert.equal(loadHideDone(storage), false);
+});
+
+test('groupPieces separa as peças por tipo, sem grupo vazio e sem perder peça do time', () => {
+  const groups = groupPieces([{ type: 'gema', name: 'g' }, { type: 'classe', name: 'c' }, { type: 'gema', name: 'h' }]);
+  assert.deepEqual(groups.map((g) => [g.label, g.pieces.map((p) => p.name)]), [['Classe', ['c']], ['Gemas', ['g', 'h']]]);
+  const team = JSON.parse(readFileSync(new URL('../data/team.json', import.meta.url), 'utf8'));
+  for (const m of team.members) {
+    assert.equal(groupPieces(m.pieces).flatMap((g) => g.pieces).length, m.pieces.length, m.character);
+  }
 });
 
 test('computeProgress ignora ids que sumiram; passo compartilhado conta para cada um que precisa', () => {

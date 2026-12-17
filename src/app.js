@@ -1,9 +1,10 @@
 import {
   CHARACTERS, loadDone, saveDone, computeProgress, nextStep, groupByChapter,
   filterSteps, pieceDone, pieceProgress, stepCharacters, exportProgress, importProgress,
-  loadHideDone, saveHideDone,
+  loadHideDone, saveHideDone, groupPieces,
 } from './progress.js';
 import { describeStep } from './describe.js';
+import { pieceIcon } from './icons.js';
 
 const NAMES = { noah: 'Noah', mio: 'Mio', eunie: 'Eunie', taion: 'Taion', lanz: 'Lanz', sena: 'Sena', todos: 'Time' };
 const chapterName = (c) => (c === 'pos' ? 'Depois de zerar' : `Capítulo ${c}`);
@@ -151,6 +152,37 @@ function renderSteps() {
   }));
 }
 
+function renderPiece(m, p) {
+  const ok = pieceDone(p, state.done);
+  const { done, total } = pieceProgress(p, state.done);
+  const selected = state.piece?.name === p.name && state.piece?.character === m.character;
+  const content = [
+    el('span', { class: 'mark', 'aria-hidden': 'true' }, ok ? '✓' : '○'),
+    el('span', { class: 'pname' }, p.name),
+    el('span', { class: 'pcount' }, total ? `${done} de ${total}` : 'sem passo'),
+  ];
+  return el('li', { class: ok ? 'ok' : '' }, total
+    ? el('button', {
+      type: 'button', class: 'piece', 'aria-pressed': String(selected),
+      title: `Mostrar só os passos de ${p.name}`,
+      onclick: () => {
+        state.piece = selected ? null : { character: m.character, name: p.name, stepIds: p.stepIds };
+        state.character = null;
+        render();
+        if (state.piece) $('steps-h').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      },
+    }, content)
+    : el('div', { class: 'piece' }, content));
+}
+
+function renderPieceGroup(m, { type, label, pieces }) {
+  const icon = el('span', { class: 'group-icon' });
+  icon.innerHTML = pieceIcon(type);
+  return el('section', { class: 'piece-group' }, icon,
+    el('h4', {}, label),
+    el('ul', { class: 'pieces' }, pieces.map((p) => renderPiece(m, p))));
+}
+
 function renderTeam() {
   const t = state.team;
   const members = t.members
@@ -159,28 +191,7 @@ function renderTeam() {
       el('h3', {}, el('span', { class: 'dot-mark', 'aria-hidden': 'true' }), `${NAMES[m.character]}, ${m.class}`),
       el('div', { class: 'build' }, `${m.build} — ${m.rating}`),
       el('div', { class: 'role' }, m.role),
-      el('ul', { class: 'pieces' }, m.pieces.map((p) => {
-        const ok = pieceDone(p, state.done);
-        const { done, total } = pieceProgress(p, state.done);
-        const selected = state.piece?.name === p.name && state.piece?.character === m.character;
-        const content = [
-          el('span', { class: 'mark', 'aria-hidden': 'true' }, ok ? '✓' : '○'),
-          el('span', { class: 'pname' }, p.name),
-          el('span', { class: 'pcount' }, total ? `${done} de ${total}` : 'sem passo'),
-        ];
-        return el('li', { class: ok ? 'ok' : '' }, total
-          ? el('button', {
-            type: 'button', class: 'piece', 'aria-pressed': String(selected),
-            title: `Mostrar só os passos de ${p.name}`,
-            onclick: () => {
-              state.piece = selected ? null : { character: m.character, name: p.name, stepIds: p.stepIds };
-              state.character = null;
-              render();
-              if (state.piece) $('steps-h').scrollIntoView({ behavior: 'smooth', block: 'start' });
-            },
-          }, content)
-          : el('div', { class: 'piece' }, content));
-      }))));
+      groupPieces(m.pieces).map((g) => renderPieceGroup(m, g))));
   const sections = [
     ...members,
     el('section', { class: 'hero' }, el('strong', {}, `Herói: ${t.hero.name} (${t.hero.class})`), el('div', {}, t.hero.reason)),
