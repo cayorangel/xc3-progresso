@@ -259,7 +259,7 @@ function setupIO() {
 }
 
 async function main() {
-  const [steps, team] = await Promise.all(['data/steps.json', 'data/team.json'].map((u) => fetch(u).then((r) => r.json())));
+  const [steps, team] = await Promise.all(['data/steps.json', 'data/team.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.json())));
   state.steps = steps;
   state.team = team;
   state.done = loadDone(localStorage);
